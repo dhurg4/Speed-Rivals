@@ -1,21 +1,14 @@
 using UnityEngine;
 using UnityEditor;
-using UnityEditor.AnimatedValues;
 
 [CustomEditor(typeof(PrometeoCarController))]
 [System.Serializable]
-public class PrometeoEditor : Editor{
-
-  enum displayFieldType {DisplayAsAutomaticFields, DisplayAsCustomizableGUIFields}
-  displayFieldType DisplayFieldType;
+public class PrometeoEditor : Editor {
 
   private PrometeoCarController prometeo;
   private SerializedObject SO;
-  //
-  //
-  //CAR SETUP
-  //
-  //
+
+  // CAR SETUP
   private SerializedProperty maxSpeed;
   private SerializedProperty maxReverseSpeed;
   private SerializedProperty accelerationMultiplier;
@@ -25,11 +18,8 @@ public class PrometeoEditor : Editor{
   private SerializedProperty decelerationMultiplier;
   private SerializedProperty handbrakeDriftMultiplier;
   private SerializedProperty bodyMassCenter;
-  //
-  //
-  //WHEELS VARIABLES
-  //
-  //
+
+  // WHEELS
   private SerializedProperty frontLeftMesh;
   private SerializedProperty frontLeftCollider;
   private SerializedProperty frontRightMesh;
@@ -38,41 +28,28 @@ public class PrometeoEditor : Editor{
   private SerializedProperty rearLeftCollider;
   private SerializedProperty rearRightMesh;
   private SerializedProperty rearRightCollider;
-  //
-  //
-  //PARTICLE SYSTEMS' VARIABLES
-  //
-  //
+
+  // EFFECTS
   private SerializedProperty useEffects;
   private SerializedProperty RLWParticleSystem;
   private SerializedProperty RRWParticleSystem;
   private SerializedProperty RLWTireSkid;
   private SerializedProperty RRWTireSkid;
-  //
-  //
-  //SPEED TEXT (UI) VARIABLES
-  //
-  //
+
+  // UI
   private SerializedProperty useUI;
   private SerializedProperty carSpeedText;
-  //
-  //
-  //SPEED TEXT (UI) VARIABLES
-  //
-  //
+
+  // SOUNDS
   private SerializedProperty useSounds;
   private SerializedProperty carEngineSound;
   private SerializedProperty tireScreechSound;
-  //
-  //
-  //TOUCH CONTROLS VARIABLES
-  //
-  //
-  private SerializedProperty useTouchControls;
-  private SerializedProperty throttleButton;
-  private SerializedProperty reverseButton;
-  private SerializedProperty turnRightButton;
-  private SerializedProperty turnLeftButton;
+
+  // CONTROLS
+  private SerializedProperty forwardButton;
+  private SerializedProperty backButton;
+  private SerializedProperty leftButton;
+  private SerializedProperty rightButton;
   private SerializedProperty handbrakeButton;
 
   private void OnEnable(){
@@ -111,28 +88,21 @@ public class PrometeoEditor : Editor{
     carEngineSound = SO.FindProperty("carEngineSound");
     tireScreechSound = SO.FindProperty("tireScreechSound");
 
-    useTouchControls = SO.FindProperty("useTouchControls");
-    throttleButton = SO.FindProperty("throttleButton");
-    reverseButton = SO.FindProperty("reverseButton");
-    turnRightButton = SO.FindProperty("turnRightButton");
-    turnLeftButton = SO.FindProperty("turnLeftButton");
+    forwardButton = SO.FindProperty("forwardButton");
+    backButton = SO.FindProperty("backButton");
+    leftButton = SO.FindProperty("leftButton");
+    rightButton = SO.FindProperty("rightButton");
     handbrakeButton = SO.FindProperty("handbrakeButton");
-
   }
 
   public override void OnInspectorGUI(){
-
     SO.Update();
 
+    // CAR SETUP
     GUILayout.Space(25);
     GUILayout.Label("CAR SETUP", EditorStyles.boldLabel);
     GUILayout.Space(10);
-    //
-    //
-    //CAR SETUP
-    //
-    //
-    //
+
     maxSpeed.intValue = EditorGUILayout.IntSlider("Max Speed:", maxSpeed.intValue, 20, 190);
     maxReverseSpeed.intValue = EditorGUILayout.IntSlider("Max Reverse Speed:", maxReverseSpeed.intValue, 10, 120);
     accelerationMultiplier.intValue = EditorGUILayout.IntSlider("Acceleration Multiplier:", accelerationMultiplier.intValue, 1, 10);
@@ -143,12 +113,18 @@ public class PrometeoEditor : Editor{
     handbrakeDriftMultiplier.intValue = EditorGUILayout.IntSlider("Drift Multiplier:", handbrakeDriftMultiplier.intValue, 1, 10);
     EditorGUILayout.PropertyField(bodyMassCenter, new GUIContent("Mass Center of Car: "));
 
-    //
-    //
-    //WHEELS
-    //
-    //
+    // KEYBOARD CONTROLS
+    GUILayout.Space(25);
+    GUILayout.Label("KEYBOARD CONTROLS", EditorStyles.boldLabel);
+    GUILayout.Space(10);
 
+    EditorGUILayout.PropertyField(forwardButton, new GUIContent("Throttle Key:"));
+    EditorGUILayout.PropertyField(backButton, new GUIContent("Reverse Key:"));
+    EditorGUILayout.PropertyField(leftButton, new GUIContent("Steer Left Key:"));
+    EditorGUILayout.PropertyField(rightButton, new GUIContent("Steer Right Key:"));
+    EditorGUILayout.PropertyField(handbrakeButton, new GUIContent("Handbrake Key:"));
+
+    // WHEELS
     GUILayout.Space(25);
     GUILayout.Label("WHEELS", EditorStyles.boldLabel);
     GUILayout.Space(10);
@@ -165,12 +141,7 @@ public class PrometeoEditor : Editor{
     EditorGUILayout.PropertyField(rearRightMesh, new GUIContent("Rear Right Mesh: "));
     EditorGUILayout.PropertyField(rearRightCollider, new GUIContent("Rear Right Collider: "));
 
-    //
-    //
-    //EFFECTS
-    //
-    //
-
+    // EFFECTS
     GUILayout.Space(25);
     GUILayout.Label("EFFECTS", EditorStyles.boldLabel);
     GUILayout.Space(10);
@@ -186,12 +157,7 @@ public class PrometeoEditor : Editor{
 
     EditorGUILayout.EndToggleGroup();
 
-    //
-    //
-    //UI
-    //
-    //
-
+    // UI
     GUILayout.Space(25);
     GUILayout.Label("UI", EditorStyles.boldLabel);
     GUILayout.Space(10);
@@ -203,12 +169,7 @@ public class PrometeoEditor : Editor{
 
     EditorGUILayout.EndToggleGroup();
 
-    //
-    //
-    //SOUNDS
-    //
-    //
-
+    // SOUNDS
     GUILayout.Space(25);
     GUILayout.Label("SOUNDS", EditorStyles.boldLabel);
     GUILayout.Space(10);
@@ -221,17 +182,7 @@ public class PrometeoEditor : Editor{
 
     EditorGUILayout.EndToggleGroup();
 
-    //
-    //
-    //TOUCH CONTROLS
-    //
-    //
-
-    //END
-
     GUILayout.Space(10);
     SO.ApplyModifiedProperties();
-
   }
-
 }
