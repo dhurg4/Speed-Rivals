@@ -17,6 +17,7 @@ public class Player : MonoBehaviour
 
     private void initialiseColliders()
     {
+        collidersBool.Clear();
         for (int i = 0; i < trackColliders.Count; i++)
         {
             collidersBool.Add(false);

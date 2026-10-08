@@ -17,7 +17,9 @@ public class GameManager : MonoBehaviour
     // [SerializeField] private GameObject raceFinish;
 
 
-    public int lap { get; private set; } = 0;
+    public int lap1 { get; private set; } = 0;
+    public int lap2 { get; private set; } = 0;
+
 
 
     private void Awake()
@@ -50,9 +52,10 @@ public class GameManager : MonoBehaviour
 
     public void Play()
     {
-        lap = 1;
-        lapText1.SetText("Lap: " + lap);
-        lapText2.SetText("Lap: " + lap);
+        lap1 = 1;
+        lap2 = 1;
+        lapText1.SetText("Lap: " + lap1);
+        lapText2.SetText("Lap: " + lap2);
 
         // startButton.SetActive(false);
         // raceFinish.SetActive(false);
@@ -73,31 +76,33 @@ public class GameManager : MonoBehaviour
 
     public void IncreaseLap(int player)
     {
-        if(lap < 3)
+        if (player == 1)
         {
-            lap++;
-            if (player == 1)
+            if (lap1 < 3)
             {
-                lapText1.SetText("Lap: " + lap);
+                lap1++;
+                lapText1.SetText("Lap: " + lap1);
+            }
+            else
+            {
+                Debug.Log("Player 1 finished the race!");
+                RaceFinish();
+                
+            }
+                
+        }
+        else if (player == 2)
+        {
+            if (lap2 < 3)
+            {
+                lap2++;
+                lapText2.SetText("Lap: " + lap2);
             }else
             {
-                lapText2.SetText("Lap: " + lap);
+                Debug.Log("Player 2 finished the race!");
+                RaceFinish();
             }
             
-        }else
-        {
-            if (player == 1)
-            {
-                lapText1.SetText("Lap: " + lap);
-                Debug.Log("Race finished!");
-                Pause();
-            }else
-            {
-                lapText2.SetText("Lap: " + lap);
-                Debug.Log("Race finished!");
-                Pause();
-
-            }
         }
         
     }
