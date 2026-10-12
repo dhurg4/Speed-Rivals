@@ -1,5 +1,7 @@
 using UnityEngine;
 using TMPro;
+using System.Collections.Generic;
+using UnityEngine.SceneManagement; 
 
 [DefaultExecutionOrder(-1)]
 public class GameManager : MonoBehaviour
@@ -13,12 +15,18 @@ public class GameManager : MonoBehaviour
 
     [SerializeField] private TextMeshProUGUI lapText2;
 
-    // [SerializeField] private GameObject startButton;
-    // [SerializeField] private GameObject raceFinish;
+    [SerializeField] private Canvas startScreen;
+
+    //[SerializeField] private TextMeshProUGUI startButton;
+    [SerializeField] private Canvas raceFinish;
+    [SerializeField] private TextMeshProUGUI winnerDisplay;
+
 
 
     public int lap1 { get; private set; } = 0;
     public int lap2 { get; private set; } = 0;
+
+    public bool inTutorial = true;
 
 
 
@@ -40,7 +48,20 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
-        Play(); //CHANGE TO PAUSE
+        Pause();
+        raceFinish.enabled = false;
+        startScreen.enabled = true;
+
+    }
+
+    public void StartGame() // change placement of players to real track upon spawn
+    {
+        Play();
+    }
+
+    public void StartTutorial() //change placement of players on tutorial track upon spawn
+    {
+       Play(); 
     }
 
     public void Pause()
@@ -52,6 +73,9 @@ public class GameManager : MonoBehaviour
 
     public void Play()
     {
+        raceFinish.enabled = false;
+        startScreen.enabled = false;
+
         lap1 = 1;
         lap2 = 1;
         lapText1.SetText("Lap: " + lap1);
@@ -68,8 +92,7 @@ public class GameManager : MonoBehaviour
     public void RaceFinish()
     {
         // startButton.SetActive(true);
-        // raceFinish.SetActive(true);
-
+        raceFinish.enabled = true;
         Pause();
     }
 
@@ -85,7 +108,7 @@ public class GameManager : MonoBehaviour
             }
             else
             {
-                Debug.Log("Player 1 finished the race!");
+                winnerDisplay.SetText("Player 1 Wins!");
                 RaceFinish();
                 
             }
@@ -99,12 +122,23 @@ public class GameManager : MonoBehaviour
                 lapText2.SetText("Lap: " + lap2);
             }else
             {
-                Debug.Log("Player 2 finished the race!");
+                winnerDisplay.SetText("Player 2 Wins!");
                 RaceFinish();
             }
             
         }
         
     }
+
+
+   public void ResetGame()
+    {
+        Play();
+
+        // Reload the currently active scene
+        Scene currentScene = SceneManager.GetActiveScene();
+        SceneManager.LoadScene(currentScene.name);
+    }
+
 
 }
