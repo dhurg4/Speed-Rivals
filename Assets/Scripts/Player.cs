@@ -7,13 +7,50 @@ public class Player : MonoBehaviour
 {
     [SerializeField] private int playerId = 0; 
 
-    [SerializeField]
     List<Collider> trackColliders = new List<Collider>();
 
-    [SerializeField]
     private Collider lapCollider;
 
     List<bool> collidersBool = new List<bool>();
+
+    // Call this method when a map loads to wire up the new track's colliders
+    public void SetTrackColliders(List<Collider> newColliders, Collider newLapCollider)
+    {
+        trackColliders = newColliders;
+        lapCollider = newLapCollider;
+        initialiseColliders();
+
+        // Print the finish/lap collider details
+        if (lapCollider != null)
+        {
+            Debug.Log($"[Player {playerId}] Lap/Finish Collider assigned: {lapCollider.gameObject.name}");
+        }
+        else
+        {
+            Debug.LogWarning($"[Player {playerId}] Lap Collider is NULL!");
+        }
+
+        // Print all track checkpoint colliders
+        if (newColliders != null && newColliders.Count > 0)
+        {
+            Debug.Log($"[Player {playerId}] Registering {newColliders.Count} track colliders:");
+            for (int i = 0; i < newColliders.Count; i++)
+            {
+                if (newColliders[i] != null)
+                {
+                    Debug.Log($" -> Index {i}: {newColliders[i].gameObject.name}");
+                }
+                else
+                {
+                    Debug.LogWarning($" -> Index {i}: MISSING / UNASSIGNED (Null)!");
+                }
+            }
+        }
+        else
+        {
+            Debug.LogWarning($"[Player {playerId}] Track colliders list is empty or null!");
+        }
+    }
 
     private void initialiseColliders()
     {
