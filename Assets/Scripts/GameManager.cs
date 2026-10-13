@@ -54,6 +54,13 @@ public class GameManager : MonoBehaviour
 
     }
 
+    public void QuitGame()
+    {
+        Application.Quit();
+        Debug.Log("Game is exiting");
+
+    }
+
     public void StartGame() // change placement of players to real track upon spawn
     {
         Play();
@@ -105,6 +112,7 @@ public class GameManager : MonoBehaviour
             {
                 lap1++;
                 lapText1.SetText("Lap: " + lap1);
+                player1.SetLap(lap1);
             }
             else
             {
@@ -120,6 +128,7 @@ public class GameManager : MonoBehaviour
             {
                 lap2++;
                 lapText2.SetText("Lap: " + lap2);
+                player2.SetLap(lap2);
             }else
             {
                 winnerDisplay.SetText("Player 2 Wins!");

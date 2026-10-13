@@ -1,6 +1,8 @@
 using UnityEngine;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
+using System.Dynamic;
+using TMPro;
 
 
 public class Player : MonoBehaviour
@@ -11,7 +13,33 @@ public class Player : MonoBehaviour
 
     private Collider lapCollider;
 
+    private int lap;
+    private int colliderPos;
+
+    [SerializeField] private TextMeshProUGUI positionGUI;
+
     List<bool> collidersBool = new List<bool>();
+
+    public void SetPositionUI(string pos)
+    {
+        positionGUI.SetText(pos);
+    }
+
+    public int GetCheckpoint()
+    {
+        return colliderPos;
+    }
+
+    public int GetLap()
+    {
+        return lap;
+    }
+
+    public void SetLap(int currLap)
+    {
+        lap = currLap;
+    }
+
 
     // Call this method when a map loads to wire up the new track's colliders
     public void SetTrackColliders(List<Collider> newColliders, Collider newLapCollider)
@@ -122,6 +150,7 @@ public class Player : MonoBehaviour
         }
 
         collidersBool[index] = true;
+        colliderPos = index;
     }
 
 
