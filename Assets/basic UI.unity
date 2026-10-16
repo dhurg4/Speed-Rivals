@@ -314,8 +314,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Home Screen
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 42c5ae372a4ea497aa69cf4a6569a81b, type: 2}
-  m_sharedMaterial: {fileID: 3917930913950272650, guid: 42c5ae372a4ea497aa69cf4a6569a81b, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6a7f925a0586b4668be5272ca9dd5767, type: 2}
+  m_sharedMaterial: {fileID: -7856301729366087323, guid: 6a7f925a0586b4668be5272ca9dd5767, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -580,11 +580,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 316850fdf9faf422bb473642240b771d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RaceTimelineUI
-  timelineBar: {fileID: 0}
-  cars:
-  - {carPlayer: {fileID: 1647895849}, carIconOnTimeline: {fileID: 0}}
-  - {carPlayer: {fileID: 1633010481}, carIconOnTimeline: {fileID: 0}}
-  barWidth: 0
 --- !u!114 &305289257
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1400,8 +1395,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 42c5ae372a4ea497aa69cf4a6569a81b, type: 2}
-  m_sharedMaterial: {fileID: 3917930913950272650, guid: 42c5ae372a4ea497aa69cf4a6569a81b, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6a7f925a0586b4668be5272ca9dd5767, type: 2}
+  m_sharedMaterial: {fileID: -7856301729366087323, guid: 6a7f925a0586b4668be5272ca9dd5767, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1818,7 +1813,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 100, y: -50}
-  m_SizeDelta: {x: 150, y: 20}
+  m_SizeDelta: {x: 160, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &662333147
 MonoBehaviour:
@@ -1842,8 +1837,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: LapPlayer1
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 42c5ae372a4ea497aa69cf4a6569a81b, type: 2}
-  m_sharedMaterial: {fileID: 3917930913950272650, guid: 42c5ae372a4ea497aa69cf4a6569a81b, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6a7f925a0586b4668be5272ca9dd5767, type: 2}
+  m_sharedMaterial: {fileID: -7856301729366087323, guid: 6a7f925a0586b4668be5272ca9dd5767, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2005,7 +2000,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1385697564}
         m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
-        m_MethodName: StartGame
+        m_MethodName: StartTutorial
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2830,7 +2825,7 @@ GameObject:
   - component: {fileID: 1385697564}
   - component: {fileID: 1385697565}
   m_Layer: 0
-  m_Name: GameManager
+  m_Name: GameManagerTut
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2870,7 +2865,6 @@ MonoBehaviour:
   startScreen: {fileID: 586696511}
   raceFinish: {fileID: 454404440}
   winnerDisplay: {fileID: 1995498413}
-  inTutorial: 1
 --- !u!81 &1385697565
 AudioListener:
   m_ObjectHideFlags: 0
@@ -3168,6 +3162,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player
   playerId: 2
   positionGUI: {fileID: 1253446691}
+  forward: {fileID: 0}
+  brake: {fileID: 0}
+  turnRight: {fileID: 0}
+  turnLeft: {fileID: 0}
 --- !u!1001 &1638923593
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3265,7 +3263,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 104, y: -50}
-  m_SizeDelta: {x: 150, y: 20}
+  m_SizeDelta: {x: 160, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1640226136
 MonoBehaviour:
@@ -3291,8 +3289,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 42c5ae372a4ea497aa69cf4a6569a81b, type: 2}
-  m_sharedMaterial: {fileID: 3917930913950272650, guid: 42c5ae372a4ea497aa69cf4a6569a81b, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6a7f925a0586b4668be5272ca9dd5767, type: 2}
+  m_sharedMaterial: {fileID: -7856301729366087323, guid: 6a7f925a0586b4668be5272ca9dd5767, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3430,6 +3428,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player
   playerId: 1
   positionGUI: {fileID: 1434751782}
+  forward: {fileID: 0}
+  brake: {fileID: 0}
+  turnRight: {fileID: 0}
+  turnLeft: {fileID: 0}
 --- !u!1001 &1656617723
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4048,8 +4050,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 42c5ae372a4ea497aa69cf4a6569a81b, type: 2}
-  m_sharedMaterial: {fileID: 3917930913950272650, guid: 42c5ae372a4ea497aa69cf4a6569a81b, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6a7f925a0586b4668be5272ca9dd5767, type: 2}
+  m_sharedMaterial: {fileID: -7856301729366087323, guid: 6a7f925a0586b4668be5272ca9dd5767, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4631,7 +4633,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Winner
+  m_text: WINNER
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 42c5ae372a4ea497aa69cf4a6569a81b, type: 2}
   m_sharedMaterial: {fileID: 3917930913950272650, guid: 42c5ae372a4ea497aa69cf4a6569a81b, type: 2}
@@ -4640,8 +4642,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4287156223
+  m_fontColor: {r: 1, g: 0.81320757, b: 0.5330188, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:

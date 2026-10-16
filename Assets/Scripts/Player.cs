@@ -17,8 +17,35 @@ public class Player : MonoBehaviour
     private int colliderPos;
 
     [SerializeField] private TextMeshProUGUI positionGUI;
+    [SerializeField] private GameObject forward;
+    [SerializeField] private GameObject brake;
+    [SerializeField] private GameObject turnRight;
+    [SerializeField] private GameObject turnLeft;
+
+
 
     List<bool> collidersBool = new List<bool>();
+
+    public void showForwardTut()
+    {
+        Debug.Log("Player " + playerId + " forward tutorial.");
+    }
+
+    public void showBrakeTut()
+    {
+        Debug.Log("Player " + playerId + " brake tutorial.");
+
+    }
+
+    public void showRightTut()
+    {
+        
+    }
+
+    public void showLeftTut()
+    {
+        
+    }
 
     public void SetPositionUI(string pos)
     {
@@ -158,7 +185,6 @@ public class Player : MonoBehaviour
     void Start()
     {
         initialiseColliders();
-        
     }
 
 }

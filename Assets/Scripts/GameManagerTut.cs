@@ -1,7 +1,10 @@
 using UnityEngine;
 using TMPro;
+using System.Collections;
 using System.Collections.Generic;
-using UnityEngine.SceneManagement; 
+using UnityEngine.SceneManagement;
+using System.Threading.Tasks;
+
 
 [DefaultExecutionOrder(-1)]
 public class GameManager : MonoBehaviour
@@ -25,8 +28,6 @@ public class GameManager : MonoBehaviour
 
     public int lap1 { get; private set; } = 0;
     public int lap2 { get; private set; } = 0;
-
-    public bool inTutorial = true;
 
 
 
@@ -61,14 +62,54 @@ public class GameManager : MonoBehaviour
 
     }
 
-    public void StartGame() // change placement of players to real track upon spawn
+    public void StartTutorial()
     {
-        Play();
+        StartCoroutine(TutorialRoutine());
     }
 
-    public void StartTutorial() //change placement of players on tutorial track upon spawn
+    private IEnumerator TutorialRoutine()
     {
-       Play(); 
+        Play(); 
+
+        yield return new WaitForSeconds(0.5f);
+
+        Pause();
+
+        // showing forward tutorial
+        player1.showForwardTut();
+        player2.showForwardTut();
+
+        // space to continue
+        yield return WaitUntilSpacePressed();
+
+        Play();
+
+        // wait 2s before next tut
+        yield return new WaitForSeconds(1f);
+
+        Pause();
+
+        // showing brake tutorial
+        player1.showBrakeTut();
+        player2.showBrakeTut();
+
+        // space to continue
+        yield return WaitUntilSpacePressed();
+
+        Play();
+
+        //track if at least one player is near the turn collider (collider 2)
+        //do turning tutorials
+        
+    }
+
+    // Helper coroutine that pauses execution until Spacebar is pressed
+    private IEnumerator WaitUntilSpacePressed()
+    {
+        while (!Input.GetKeyDown(KeyCode.Space))
+        {
+            yield return null; // Wait for the next frame and check again
+        }
     }
 
     public void Pause()
@@ -88,9 +129,6 @@ public class GameManager : MonoBehaviour
         lapText1.SetText("Lap: " + lap1);
         lapText2.SetText("Lap: " + lap2);
 
-        // startButton.SetActive(false);
-        // raceFinish.SetActive(false);
-
         Time.timeScale = 1f;
         player1.enabled = true;
         player2.enabled = true;
@@ -108,6 +146,11 @@ public class GameManager : MonoBehaviour
     {
         if (player == 1)
         {
+            if (lap1 == 1)
+            {
+
+            }
+
             if (lap1 < 3)
             {
                 lap1++;
