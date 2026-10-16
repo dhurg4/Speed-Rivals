@@ -4,6 +4,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine.SceneManagement;
 using System.Threading.Tasks;
+using System.Runtime.Serialization;
 
 
 [DefaultExecutionOrder(-1)]
@@ -18,12 +19,21 @@ public class GameManager : MonoBehaviour
 
     [SerializeField] private TextMeshProUGUI lapText2;
 
-    [SerializeField] private Canvas startScreen;
 
     //[SerializeField] private TextMeshProUGUI startButton;
     [SerializeField] private Canvas raceFinish;
     [SerializeField] private TextMeshProUGUI winnerDisplay;
 
+    [SerializeField] private BoxCollider turnTutCollider;
+    [SerializeField] private BoxCollider lapTutCollider;
+    [SerializeField] private float turnTriggerDistance = 15f; 
+    [SerializeField] private float lapTriggerDistance = 5f;
+
+    [SerializeField] private Object homeScene;
+
+
+    private bool turnTutTriggered = false;
+    private bool lapTutTriggered = false;
 
 
     public int lap1 { get; private set; } = 0;
@@ -49,28 +59,72 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
-        Pause();
-        raceFinish.enabled = false;
-        startScreen.enabled = true;
-
-    }
-
-    public void QuitGame()
-    {
-        Application.Quit();
-        Debug.Log("Game is exiting");
-
-    }
-
-    public void StartTutorial()
-    {
+        Debug.Log("Started game");
+        Play();
         StartCoroutine(TutorialRoutine());
+
+    }
+
+
+    public void Update()
+    {
+        // avoid triggering multiple times
+        if (!turnTutTriggered)
+        {
+            if (IsPlayerNearCollider(player1, turnTutCollider) || IsPlayerNearCollider(player2, turnTutCollider))
+            {
+                turnTutTriggered = true;
+                StartCoroutine(TurnTutorialRoutine());
+            }
+        }
+
+
+        if (!lapTutTriggered)
+        {
+            if (IsPlayerNearCollider(player1, lapTutCollider) || IsPlayerNearCollider(player2, lapTutCollider))
+            {
+                lapTutTriggered = true;
+                StartCoroutine(LapTutorialRoutine());
+            }
+        }
+
+    }
+
+
+    private System.Collections.IEnumerator LapTutorialRoutine()
+    {
+        Pause();
+
+        player1.showLapTut();
+        player2.showLapTut();
+
+        // press space to continue
+        yield return WaitUntilSpacePressed();
+
+        player1.hideLapTut();
+        player2.hideLapTut();
+
+        Resume();
+    }
+
+    private System.Collections.IEnumerator TurnTutorialRoutine()
+    {
+        Pause();
+
+        player1.showTurningTut();
+        player2.showTurningTut();
+
+        // press space to continue
+        yield return WaitUntilSpacePressed();
+
+        player1.hideTurningTut();
+        player2.hideTurningTut();
+
+        Resume();
     }
 
     private IEnumerator TutorialRoutine()
     {
-        Play(); 
-
         yield return new WaitForSeconds(0.5f);
 
         Pause();
@@ -82,7 +136,10 @@ public class GameManager : MonoBehaviour
         // space to continue
         yield return WaitUntilSpacePressed();
 
-        Play();
+        player1.hideForwardTut();
+        player2.hideForwardTut();
+
+        Resume();
 
         // wait 2s before next tut
         yield return new WaitForSeconds(1f);
@@ -96,10 +153,13 @@ public class GameManager : MonoBehaviour
         // space to continue
         yield return WaitUntilSpacePressed();
 
-        Play();
+        player1.hideBrakeTut();
+        player2.hideBrakeTut();
 
-        //track if at least one player is near the turn collider (collider 2)
-        //do turning tutorials
+        Resume();
+
+        //track if at least one player is near the turn collider (collider 1)
+        //IN UPDATE!! using TurnTutRoutine()
         
     }
 
@@ -112,6 +172,26 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    private bool IsPlayerNearCollider(Player player, BoxCollider collider)
+    {
+        if (player == null || collider == null) return false;
+
+        // Measure distance from the player's position to the closest point on the collider
+        Vector3 playerPos = player.transform.position;
+        Vector3 closestPoint = collider.ClosestPoint(playerPos);
+        float distance = Vector3.Distance(playerPos, closestPoint);
+
+        if (collider == lapTutCollider)
+        {
+            return distance <= lapTriggerDistance;
+
+        }else
+        {
+            return distance <= turnTriggerDistance;
+        }
+    }
+
+
     public void Pause()
     {
         Time.timeScale = 0f;
@@ -122,13 +202,19 @@ public class GameManager : MonoBehaviour
     public void Play()
     {
         raceFinish.enabled = false;
-        startScreen.enabled = false;
 
         lap1 = 1;
         lap2 = 1;
         lapText1.SetText("Lap: " + lap1);
         lapText2.SetText("Lap: " + lap2);
 
+        Time.timeScale = 1f;
+        player1.enabled = true;
+        player2.enabled = true;
+    }
+
+    public void Resume()
+    {
         Time.timeScale = 1f;
         player1.enabled = true;
         player2.enabled = true;
@@ -180,6 +266,11 @@ public class GameManager : MonoBehaviour
             
         }
         
+    }
+
+    public void ReturnHome()
+    {
+        SceneManager.LoadScene(homeScene.name);
     }
 
 
