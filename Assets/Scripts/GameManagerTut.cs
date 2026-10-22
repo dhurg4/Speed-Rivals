@@ -169,9 +169,11 @@ public class GameManager : MonoBehaviour
         // space to continue
         yield return WaitUntilSpacePressed();
 
+        // showing brake tutorial
         player1.hideForwardTut();
         player2.hideForwardTut();
 
+        // space to continue
         Play();
 
         // wait 2s before next tut

@@ -26,50 +26,55 @@ public class Player : MonoBehaviour
 
     List<bool> collidersBool = new List<bool>();
 
+    
     public void showForwardTut()
     {
-        forward.enabled = true;
+        forward.gameObject.SetActive(true);
         Debug.Log("Player " + playerId + " forward tutorial.");
     }
 
     public void hideForwardTut()
     {
-        forward.enabled = false;
+        forward.gameObject.SetActive(false);
     }
 
-    public void showBrakeTut()
-    {
-        brake.enabled = true;
-        Debug.Log("Player " + playerId + " brake tutorial.");
 
+        public void showBrakeTut()
+    {
+        brake.gameObject.SetActive(true);
+        Debug.Log("Player " + playerId + " brake tutorial.");
     }
 
     public void hideBrakeTut()
     {
-        brake.enabled = false;
+        brake.gameObject.SetActive(false);
     }
 
+    
     public void showTurningTut()
     {
-        turn.enabled = true;
+        turn.gameObject.SetActive(true);
         Debug.Log("Player " + playerId + " turning tutorial.");
     }
 
     public void hideTurningTut()
     {
-        turn.enabled = false;
+        turn.gameObject.SetActive(false);
     }
+
+
 
     public void showLapTut()
     {
-        lapTut.enabled = true;
+        lapTut.gameObject.SetActive(true);
         Debug.Log("Player " + playerId + ", you must complete the track to make it to the next lap. No shortcuts!");
     }
 
     public void hideLapTut()
     {
-        lapTut.enabled = false;
+        lapTut.gameObject.SetActive(false);
     }
+
 
 
     public void SetPositionUI(string pos)
@@ -205,12 +210,13 @@ public class Player : MonoBehaviour
         colliderPos = index;
     }
 
+    
     private void initialiseTutorial()
     {
-        forward.enabled = false;
-        brake.enabled = false;
-        turn.enabled = false;
-        lapTut.enabled = false;
+        forward.gameObject.SetActive(false);
+        brake.gameObject.SetActive(false);
+        turn.gameObject.SetActive(false);
+        lapTut.gameObject.SetActive(false);
     }
 
 
