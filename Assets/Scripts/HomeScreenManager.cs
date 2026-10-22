@@ -42,6 +42,8 @@ public class HomeScreenManager : MonoBehaviour
     }
     public void QuitGame()
     {
+
+        //quitting
         Application.Quit();
         Debug.Log("Game is exiting");
 
