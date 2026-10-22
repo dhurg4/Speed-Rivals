@@ -220,6 +220,10 @@ public class Player : MonoBehaviour
     }
 
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
     private void Awake()
     {
         initialiseColliders();

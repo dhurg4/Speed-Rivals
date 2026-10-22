@@ -120,7 +120,10 @@ NavMeshSettings:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &10387648
 GameObject:
   m_ObjectHideFlags: 0
@@ -532,6 +535,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 49098884}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1001 &62473946
 PrefabInstance:
@@ -699,8 +705,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_Children: []
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Children:
   - {fileID: 927854993}
   - {fileID: 529611503}
@@ -710,6 +719,9 @@ RectTransform:
   - {fileID: 858745436}
   - {fileID: 102298805}
   - {fileID: 10387649}
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Father: {fileID: 2022548002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -739,7 +751,11 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_text: "Press '\u2B05\uFE0F' to turn left.\nPress '\u27A1\uFE0F' to turn right.\n\nPress 'Space' to continue."
+=======
+  m_text: 
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 =======
   m_text: 
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
@@ -960,7 +976,10 @@ CanvasRenderer:
   m_GameObject: {fileID: 71011766}
   m_CullTransparentMesh: 1
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &85306400
 GameObject:
   m_ObjectHideFlags: 0
@@ -2700,6 +2719,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 287051317}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &292679501
 GameObject:
@@ -2731,8 +2753,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_Children: []
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Children:
   - {fileID: 686763077}
   - {fileID: 361977135}
@@ -2740,6 +2765,9 @@ RectTransform:
   - {fileID: 161882072}
   - {fileID: 104499487}
   - {fileID: 2090675921}
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Father: {fileID: 2022548002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -2769,10 +2797,14 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_text: 'Press ''W'' to move forward.
 
 
     Press ''Space'' to continue.'
+=======
+  m_text: 
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 =======
   m_text: 
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
@@ -3220,7 +3252,10 @@ MonoBehaviour:
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &361977134
 GameObject:
   m_ObjectHideFlags: 0
@@ -3450,6 +3485,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 362998845}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &454404437
 GameObject:
@@ -3633,7 +3671,10 @@ CanvasRenderer:
   m_GameObject: {fileID: 527257591}
   m_CullTransparentMesh: 1
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &529611502
 GameObject:
   m_ObjectHideFlags: 0
@@ -3863,6 +3904,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 529859293}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &546319956
 GameObject:
@@ -3998,7 +4042,10 @@ CanvasRenderer:
   m_GameObject: {fileID: 546319956}
   m_CullTransparentMesh: 1
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &547817873
 GameObject:
   m_ObjectHideFlags: 0
@@ -4273,6 +4320,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 612549208}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &659803273
 GameObject:
@@ -4304,14 +4354,20 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_Children: []
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Children:
   - {fileID: 799988098}
   - {fileID: 1579156566}
   - {fileID: 193963687}
   - {fileID: 273627935}
   - {fileID: 1970541004}
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Father: {fileID: 2022548002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -4341,10 +4397,14 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_text: 'You must go through the entire track to make it to the next lap. No shortcuts!
 
 
     Press ''Space'' to continue.'
+=======
+  m_text: 
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 =======
   m_text: 
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
@@ -4565,7 +4625,10 @@ CanvasRenderer:
   m_GameObject: {fileID: 662333145}
   m_CullTransparentMesh: 1
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &686763076
 GameObject:
   m_ObjectHideFlags: 0
@@ -4657,6 +4720,9 @@ MonoBehaviour:
   m_EffectColor: {r: 0.3019608, g: 0.73333335, b: 1, a: 0.5}
   m_EffectDistance: {x: 2, y: -2}
   m_UseGraphicAlpha: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &700731301
 GameObject:
@@ -4688,8 +4754,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_Children: []
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Children:
   - {fileID: 1999096699}
   - {fileID: 1713000680}
@@ -4699,6 +4768,9 @@ RectTransform:
   - {fileID: 529859294}
   - {fileID: 986383981}
   - {fileID: 91390622}
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Father: {fileID: 2022548002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -4728,12 +4800,16 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_text: 'Press ''A'' to turn left
 
     Press ''D'' to turn right
 
 
     Press ''Space'' to continue.'
+=======
+  m_text: 
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 =======
   m_text: 
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
@@ -4817,7 +4893,10 @@ CanvasRenderer:
   m_GameObject: {fileID: 700731301}
   m_CullTransparentMesh: 1
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &737305817
 GameObject:
   m_ObjectHideFlags: 0
@@ -4909,6 +4988,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 737305817}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &752704630
 GameObject:
@@ -4940,8 +5022,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_Children: []
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Children:
   - {fileID: 2112040423}
   - {fileID: 171593802}
@@ -4949,6 +5034,9 @@ RectTransform:
   - {fileID: 188715563}
   - {fileID: 49098885}
   - {fileID: 1820185473}
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Father: {fileID: 2022548002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -4978,10 +5066,14 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_text: 'Press ''S'' to move backward/brake.
 
 
     Press ''Space'' to continue.'
+=======
+  m_text: 
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 =======
   m_text: 
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
@@ -5065,7 +5157,10 @@ CanvasRenderer:
   m_GameObject: {fileID: 752704630}
   m_CullTransparentMesh: 1
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &767001461
 GameObject:
   m_ObjectHideFlags: 0
@@ -5203,6 +5298,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 767001461}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &778898145
 GameObject:
@@ -5269,7 +5367,10 @@ MonoBehaviour:
   - {fileID: 6144999615813462741}
   totalLaps: 3
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &792302424
 GameObject:
   m_ObjectHideFlags: 0
@@ -5498,6 +5599,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 799988097}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!146 &847882513 stripped
 WheelCollider:
@@ -5505,7 +5609,10 @@ WheelCollider:
   m_PrefabInstance: {fileID: 1633010476}
   m_PrefabAsset: {fileID: 0}
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &858745435
 GameObject:
   m_ObjectHideFlags: 0
@@ -5643,6 +5750,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 858745435}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!146 &867406647 stripped
 WheelCollider:
@@ -5655,7 +5765,10 @@ GameObject:
   m_PrefabInstance: {fileID: 1633010476}
   m_PrefabAsset: {fileID: 0}
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &927854992
 GameObject:
   m_ObjectHideFlags: 0
@@ -6663,6 +6776,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1195603070}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1225049226 stripped
 GameObject:
@@ -6670,7 +6786,10 @@ GameObject:
   m_PrefabInstance: {fileID: 1633010476}
   m_PrefabAsset: {fileID: 0}
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1248604198
 GameObject:
   m_ObjectHideFlags: 0
@@ -6808,6 +6927,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1248604198}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1253446689
 GameObject:
@@ -6954,7 +7076,10 @@ GameObject:
   m_PrefabInstance: {fileID: 1633010476}
   m_PrefabAsset: {fileID: 0}
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1293968235
 GameObject:
   m_ObjectHideFlags: 0
@@ -7366,6 +7491,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1336744137}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1368025837
 GameObject:
@@ -7505,7 +7633,10 @@ Camera:
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1370366949
 GameObject:
   m_ObjectHideFlags: 0
@@ -7735,6 +7866,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1382894534}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1385697562
 GameObject:
@@ -7941,7 +8075,10 @@ CanvasRenderer:
   m_GameObject: {fileID: 1434751780}
   m_CullTransparentMesh: 1
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1453263401
 GameObject:
   m_ObjectHideFlags: 0
@@ -8171,6 +8308,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1506140517}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1556078868
 GameObject:
@@ -8202,14 +8342,20 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_Children: []
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Children:
   - {fileID: 196054492}
   - {fileID: 1382894535}
   - {fileID: 1622907215}
   - {fileID: 2013912911}
   - {fileID: 1056015030}
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Father: {fileID: 2022548002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -8239,10 +8385,14 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_text: 'You must go through the entire track to make it to the next lap. No shortcuts!
 
 
     Press ''Space'' to continue.'
+=======
+  m_text: 
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 =======
   m_text: 
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
@@ -8468,7 +8618,10 @@ WheelCollider:
   m_PrefabInstance: {fileID: 1633010476}
   m_PrefabAsset: {fileID: 0}
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1579156565
 GameObject:
   m_ObjectHideFlags: 0
@@ -8743,6 +8896,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1622907214}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1001 &1633010476
 PrefabInstance:
@@ -9102,7 +9258,10 @@ MonoBehaviour:
   turn: {fileID: 700731303}
   lapTut: {fileID: 1556078870}
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1650383281
 GameObject:
   m_ObjectHideFlags: 0
@@ -9332,6 +9491,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1659338647}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1669033538 stripped
 GameObject:
@@ -9339,7 +9501,10 @@ GameObject:
   m_PrefabInstance: {fileID: 1633010476}
   m_PrefabAsset: {fileID: 0}
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1708077985
 GameObject:
   m_ObjectHideFlags: 0
@@ -9751,6 +9916,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1715591610}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1725498018
 GameObject:
@@ -9890,7 +10058,10 @@ CanvasRenderer:
   m_GameObject: {fileID: 1725498018}
   m_CullTransparentMesh: 1
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1727197609
 GameObject:
   m_ObjectHideFlags: 0
@@ -10028,6 +10199,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1727197609}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1784057040
 GameObject:
@@ -10192,8 +10366,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_Children: []
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Children:
   - {fileID: 1882432541}
   - {fileID: 1908580691}
@@ -10201,6 +10378,9 @@ RectTransform:
   - {fileID: 1105728270}
   - {fileID: 1299352537}
   - {fileID: 1943726891}
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Father: {fileID: 2022548002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -10230,7 +10410,11 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_text: "Press '\u2B07\uFE0F' to move backward/brake.\n\nPress 'Space' to continue."
+=======
+  m_text: 
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 =======
   m_text: 
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
@@ -10441,7 +10625,10 @@ MonoBehaviour:
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1820185472
 GameObject:
   m_ObjectHideFlags: 0
@@ -10579,6 +10766,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1820185472}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!146 &1850845648 stripped
 WheelCollider:
@@ -10591,7 +10781,10 @@ GameObject:
   m_PrefabInstance: {fileID: 62473946}
   m_PrefabAsset: {fileID: 0}
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1882432540
 GameObject:
   m_ObjectHideFlags: 0
@@ -10820,6 +11013,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1908580690}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1909784404
 GameObject:
@@ -10851,8 +11047,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_Children: []
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Children:
   - {fileID: 737305818}
   - {fileID: 792302425}
@@ -10860,6 +11059,9 @@ RectTransform:
   - {fileID: 199357900}
   - {fileID: 1506140518}
   - {fileID: 1248604199}
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
   m_Father: {fileID: 2022548002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -10889,7 +11091,11 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
 <<<<<<< HEAD
+<<<<<<< HEAD
   m_text: "Press '\u2B06\uFE0F' to move forward.\n\nPress 'Space' to continue."
+=======
+  m_text: 
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 =======
   m_text: 
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
@@ -10973,7 +11179,10 @@ CanvasRenderer:
   m_GameObject: {fileID: 1909784404}
   m_CullTransparentMesh: 1
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1943726890
 GameObject:
   m_ObjectHideFlags: 0
@@ -11248,6 +11457,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1970541003}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1977309142
 GameObject:
@@ -11466,7 +11678,10 @@ CanvasRenderer:
   m_GameObject: {fileID: 1995498411}
   m_CullTransparentMesh: 1
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &1999096698
 GameObject:
   m_ObjectHideFlags: 0
@@ -11650,6 +11865,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2013912910}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &2022547996
 GameObject:
@@ -11913,7 +12131,10 @@ MonoBehaviour:
   - {fileID: 1450303151237956406}
   lapCollider: {fileID: 4081376600170814506}
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &2033776425
 GameObject:
   m_ObjectHideFlags: 0
@@ -12051,6 +12272,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2033776425}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &2035510670 stripped
 GameObject:
@@ -12058,7 +12282,10 @@ GameObject:
   m_PrefabInstance: {fileID: 62473946}
   m_PrefabAsset: {fileID: 0}
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &2075070659
 GameObject:
   m_ObjectHideFlags: 0
@@ -12333,6 +12560,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2090675920}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &2108775058 stripped
 GameObject:
@@ -12340,7 +12570,10 @@ GameObject:
   m_PrefabInstance: {fileID: 62473946}
   m_PrefabAsset: {fileID: 0}
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!1 &2112040422
 GameObject:
   m_ObjectHideFlags: 0
@@ -12432,6 +12665,9 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2112040422}
   m_CullTransparentMesh: 1
+<<<<<<< HEAD
+>>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
+=======
 >>>>>>> 6f6e7f3a1043e3e0f6227bac6caccd2a1af4c2b4
 --- !u!65 &1450303151237956406 stripped
 BoxCollider:
