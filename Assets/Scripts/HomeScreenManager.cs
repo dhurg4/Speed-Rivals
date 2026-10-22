@@ -18,6 +18,11 @@ public class HomeScreenManager : MonoBehaviour
         startScreen.enabled = true;
     }
 
+    public void ViewLeaderboard()
+    {
+        Debug.Log("Showing Leaderboard...");
+    }
+
     public void StartTutorial()
     {
         if (tutorialSceneAsset != null)
