@@ -20,9 +20,9 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI lapText2;
 
 
-    //[SerializeField] private TextMeshProUGUI startButton;
     [SerializeField] private Canvas raceFinish;
     [SerializeField] private TextMeshProUGUI winnerDisplay;
+    [SerializeField] private TextMeshProUGUI countdownDisplay;
 
     [SerializeField] private BoxCollider turnTutCollider;
     [SerializeField] private BoxCollider lapTutCollider;
@@ -48,6 +48,15 @@ public class GameManager : MonoBehaviour
         } else {
             Instance = this;
         }
+
+        raceFinish.enabled = false;
+        
+
+        lap1 = 1;
+        lap2 = 1;
+
+        lapText1.SetText("Lap: " + lap1);
+        lapText2.SetText("Lap: " + lap2);
     }
 
     private void OnDestroy()
@@ -60,8 +69,7 @@ public class GameManager : MonoBehaviour
     private void Start()
     {
         Debug.Log("Started game");
-        Play();
-        StartCoroutine(TutorialRoutine());
+        StartCoroutine(Countdown(3));
 
     }
 
@@ -90,6 +98,31 @@ public class GameManager : MonoBehaviour
 
     }
 
+    // Countdown from: https://discussions.unity.com/t/levelcountdown-before-start-3-2-1-go/563582/2
+
+    private IEnumerator Countdown(int seconds)
+    {
+        Pause();
+
+        int count = seconds;
+       
+        while (count > 0) {
+           
+            string disp = count.ToString();
+            countdownDisplay.SetText(disp);
+            yield return new WaitForSecondsRealtime(1f);
+            count --;
+        }
+       
+        // count down is finished...
+        countdownDisplay.SetText("GO!");
+        yield return new WaitForSecondsRealtime(1f);
+        countdownDisplay.enabled = false;
+        Play();
+        StartCoroutine(TutorialRoutine());
+
+    }
+
 
     private System.Collections.IEnumerator LapTutorialRoutine()
     {
@@ -104,7 +137,7 @@ public class GameManager : MonoBehaviour
         player1.hideLapTut();
         player2.hideLapTut();
 
-        Resume();
+        Play();
     }
 
     private System.Collections.IEnumerator TurnTutorialRoutine()
@@ -120,7 +153,7 @@ public class GameManager : MonoBehaviour
         player1.hideTurningTut();
         player2.hideTurningTut();
 
-        Resume();
+        Play();
     }
 
     private IEnumerator TutorialRoutine()
@@ -139,7 +172,7 @@ public class GameManager : MonoBehaviour
         player1.hideForwardTut();
         player2.hideForwardTut();
 
-        Resume();
+        Play();
 
         // wait 2s before next tut
         yield return new WaitForSeconds(1f);
@@ -156,7 +189,7 @@ public class GameManager : MonoBehaviour
         player1.hideBrakeTut();
         player2.hideBrakeTut();
 
-        Resume();
+        Play();
 
         //track if at least one player is near the turn collider (collider 1)
         //IN UPDATE!! using TurnTutRoutine()
@@ -191,7 +224,6 @@ public class GameManager : MonoBehaviour
         }
     }
 
-
     public void Pause()
     {
         Time.timeScale = 0f;
@@ -200,20 +232,6 @@ public class GameManager : MonoBehaviour
     }
 
     public void Play()
-    {
-        raceFinish.enabled = false;
-
-        lap1 = 1;
-        lap2 = 1;
-        lapText1.SetText("Lap: " + lap1);
-        lapText2.SetText("Lap: " + lap2);
-
-        Time.timeScale = 1f;
-        player1.enabled = true;
-        player2.enabled = true;
-    }
-
-    public void Resume()
     {
         Time.timeScale = 1f;
         player1.enabled = true;
