@@ -1,0 +1,224 @@
+using UnityEngine;
+using TMPro;
+using System.Collections;
+using UnityEngine.SceneManagement;
+
+[DefaultExecutionOrder(-1)]
+public class GameManager : MonoBehaviour
+{
+    public static GameManager Instance { get; private set; }
+
+    public enum GameState { Countdown, Tutorial, Gameplay, Finished }
+    public GameState currentState { get; private set; } = GameState.Countdown;
+
+    [SerializeField] private Player player1;
+    [SerializeField] private Player player2;
+
+    [SerializeField] private TextMeshProUGUI lapText1;
+    [SerializeField] private TextMeshProUGUI lapText2;
+
+    [SerializeField] private Canvas raceFinish;
+    [SerializeField] private TextMeshProUGUI winnerDisplay;
+    [SerializeField] private TextMeshProUGUI countdownDisplay;
+    [SerializeField] private Canvas menu;
+
+
+    [SerializeField] private Object homeScene;
+
+    private bool isMenuOpen = false;
+
+    public int lap1 { get; private set; } = 0;
+    public int lap2 { get; private set; } = 0;
+
+    private void Awake()
+    {
+        if (Instance != null) {
+            DestroyImmediate(gameObject);
+            return;
+        } else {
+            Instance = this;
+        }
+
+        raceFinish.enabled = false;
+        menu.enabled = false;
+
+        lap1 = 1;
+        lap2 = 1;
+
+        if (lapText1 != null) lapText1.SetText("Lap: " + lap1);
+        if (lapText2 != null) lapText2.SetText("Lap: " + lap2);
+    }
+
+    private void OnDestroy()
+    {
+        if (Instance == this) {
+            Instance = null;
+        }
+    }
+
+    private void Start()
+    {
+        StartCoroutine(CountdownRoutine(3));
+    }
+
+    public void Update()
+    {
+        // Toggle Escape Menu
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            if (isMenuOpen)
+            {
+                HideMenu();
+            }
+            else if (currentState != GameState.Finished)
+            {
+                ShowMenu();
+            }
+        }
+
+        // Do not process world triggers if menu is open, in countdown, tutorial, or finished
+        if (isMenuOpen || currentState != GameState.Gameplay) return;
+    }
+
+    public void ShowMenu()
+    {
+        isMenuOpen = true;
+        menu.enabled = true;
+        Pause(); // Freezes game time and disables player components
+    }
+
+    public void HideMenu()
+    {
+        menu.enabled = false;
+        isMenuOpen = false;
+        
+        // ONLY re-enable player movement if we were in actual gameplay prior to pausing!
+        if (currentState == GameState.Gameplay)
+        {
+            Play();
+        }
+        else
+        {
+            // If in Countdown or Tutorial, keep player scripts disabled (Pause state), 
+            // but keep Time.timeScale = 0 so coroutines can resume waiting properly.
+            Time.timeScale = 0f;
+            if (player1 != null) player1.enabled = false;
+            if (player2 != null) player2.enabled = false;
+        }
+    }
+
+    private IEnumerator CountdownRoutine(int seconds)
+    {
+        currentState = GameState.Countdown;
+        Pause();
+
+        int count = seconds;
+       
+        while (count > 0) {
+            countdownDisplay.SetText(count.ToString());
+
+            // Pause countdown timer if escape menu is open
+            float timer = 0f;
+            while (timer < 1f)
+            {
+                if (!isMenuOpen)
+                {
+                    timer += Time.unscaledDeltaTime;
+                }
+                yield return null;
+            }
+
+            count--;
+        }
+       
+        countdownDisplay.SetText("GO!");
+
+        // Pause display hold if escape menu is open
+        float goTimer = 0f;
+        while (goTimer < 1f)
+        {
+            if (!isMenuOpen)
+            {
+                goTimer += Time.unscaledDeltaTime;
+            }
+            yield return null;
+        }
+
+        countdownDisplay.enabled = false;
+
+        currentState = GameState.Gameplay;
+        if (!isMenuOpen)
+        {
+            Play();
+        }
+    }
+
+
+    public void Pause()
+    {
+        Time.timeScale = 0f;
+        if (player1 != null) player1.enabled = false;
+        if (player2 != null) player2.enabled = false;
+    }
+
+    public void Play()
+    {
+        if (isMenuOpen) return;
+
+        Time.timeScale = 1f;
+        if (player1 != null) player1.enabled = true;
+        if (player2 != null) player2.enabled = true;
+    }
+
+    public void RaceFinish()
+    {
+        currentState = GameState.Finished;
+        raceFinish.enabled = true;
+        Pause();
+    }
+
+    public void IncreaseLap(int player)
+    {
+        if (player == 1)
+        {
+            if (lap1 < 3)
+            {
+                lap1++;
+                lapText1.SetText("Lap: " + lap1);
+                player1.SetLap(lap1);
+            }
+            else
+            {
+                winnerDisplay.SetText("Player 1 Wins!");
+                RaceFinish();
+            }
+        }
+        else if (player == 2)
+        {
+            if (lap2 < 3)
+            {
+                lap2++;
+                lapText2.SetText("Lap: " + lap2);
+                player2.SetLap(lap2);
+            }
+            else
+            {
+                winnerDisplay.SetText("Player 2 Wins!");
+                RaceFinish();
+            }
+        }
+    }
+
+    public void ReturnHome()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(homeScene.name);
+    }
+
+    public void ResetGame()
+    {
+        Time.timeScale = 1f;
+        Scene currentScene = SceneManager.GetActiveScene();
+        SceneManager.LoadScene(currentScene.name);
+    }
+}

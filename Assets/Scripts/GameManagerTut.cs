@@ -4,15 +4,15 @@ using System.Collections;
 using UnityEngine.SceneManagement;
 
 [DefaultExecutionOrder(-1)]
-public class GameManager : MonoBehaviour
+public class GameManagerTut : MonoBehaviour
 {
-    public static GameManager Instance { get; private set; }
+    public static GameManagerTut Instance { get; private set; }
 
     public enum GameState { Countdown, Tutorial, Gameplay, Finished }
     public GameState currentState { get; private set; } = GameState.Countdown;
 
-    [SerializeField] private Player player1;
-    [SerializeField] private Player player2;
+    [SerializeField] private PlayerTut player1;
+    [SerializeField] private PlayerTut player2;
 
     [SerializeField] private TextMeshProUGUI lapText1;
     [SerializeField] private TextMeshProUGUI lapText2;
@@ -287,7 +287,7 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    private bool IsPlayerNearCollider(Player player, BoxCollider collider)
+    private bool IsPlayerNearCollider(PlayerTut player, BoxCollider collider)
     {
         if (player == null || collider == null) return false;
 

@@ -1,3 +1,4 @@
+using System.Runtime.Serialization;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -5,7 +6,8 @@ public class HomeScreenManager : MonoBehaviour
 {
     [SerializeField] private Canvas startScreen;
     
-    [SerializeField] private Object tutorialSceneAsset;
+    [SerializeField] private Object tutorialScene;
+    [SerializeField] private Object track1Scene;
 
 
     private void Awake()
@@ -25,11 +27,11 @@ public class HomeScreenManager : MonoBehaviour
 
     public void StartTutorial()
     {
-        if (tutorialSceneAsset != null)
+        if (tutorialScene != null)
         {
             Debug.Log("Loading scene...");
             startScreen.enabled = false;
-            SceneManager.LoadScene(tutorialSceneAsset.name);
+            SceneManager.LoadScene(tutorialScene.name);
         }
         else
         {
@@ -39,10 +41,10 @@ public class HomeScreenManager : MonoBehaviour
 
     public void StartGame()
     {
-        if (tutorialSceneAsset != null)
+        if (track1Scene != null)
         {
             startScreen.enabled = false;
-            SceneManager.LoadScene(tutorialSceneAsset.name);
+            SceneManager.LoadScene(track1Scene.name);
         }
     }
     public void QuitGame()

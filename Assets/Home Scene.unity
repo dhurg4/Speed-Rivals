@@ -963,7 +963,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HomeScreenManager
   startScreen: {fileID: 586696511}
-  tutorialSceneAsset: {fileID: 102900000, guid: c2b9c2482141d4b03886d79b29d28cbd, type: 3}
+  tutorialScene: {fileID: 102900000, guid: c2b9c2482141d4b03886d79b29d28cbd, type: 3}
+  track1Scene: {fileID: 102900000, guid: 71d637ef984d34cc088072c688f00e1e, type: 3}
 --- !u!1 &1939479890
 GameObject:
   m_ObjectHideFlags: 0

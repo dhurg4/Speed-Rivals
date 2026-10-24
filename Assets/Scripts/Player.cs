@@ -17,64 +17,8 @@ public class Player : MonoBehaviour
     private int colliderPos;
 
     [SerializeField] private TextMeshProUGUI positionGUI;
-    [SerializeField] private TextMeshProUGUI forward;
-    [SerializeField] private TextMeshProUGUI brake;
-    [SerializeField] private TextMeshProUGUI turn;
-    [SerializeField] private TextMeshProUGUI lapTut;
-
-
 
     List<bool> collidersBool = new List<bool>();
-
-    
-    public void showForwardTut()
-    {
-        forward.gameObject.SetActive(true);
-        Debug.Log("Player " + playerId + " forward tutorial.");
-    }
-
-    public void hideForwardTut()
-    {
-        forward.gameObject.SetActive(false);
-    }
-
-
-        public void showBrakeTut()
-    {
-        brake.gameObject.SetActive(true);
-        Debug.Log("Player " + playerId + " brake tutorial.");
-    }
-
-    public void hideBrakeTut()
-    {
-        brake.gameObject.SetActive(false);
-    }
-
-    
-    public void showTurningTut()
-    {
-        turn.gameObject.SetActive(true);
-        Debug.Log("Player " + playerId + " turning tutorial.");
-    }
-
-    public void hideTurningTut()
-    {
-        turn.gameObject.SetActive(false);
-    }
-
-
-
-    public void showLapTut()
-    {
-        lapTut.gameObject.SetActive(true);
-        Debug.Log("Player " + playerId + ", you must complete the track to make it to the next lap. No shortcuts!");
-    }
-
-    public void hideLapTut()
-    {
-        lapTut.gameObject.SetActive(false);
-    }
-
 
 
     public void SetPositionUI(string pos)
@@ -210,19 +154,10 @@ public class Player : MonoBehaviour
         colliderPos = index;
     }
 
-    
-    private void initialiseTutorial()
-    {
-        forward.gameObject.SetActive(false);
-        brake.gameObject.SetActive(false);
-        turn.gameObject.SetActive(false);
-        lapTut.gameObject.SetActive(false);
-    }
 
-
+//on open
     private void Awake()
     {
         initialiseColliders();
-        initialiseTutorial();
     }
 }
