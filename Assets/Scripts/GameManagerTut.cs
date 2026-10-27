@@ -353,6 +353,7 @@ public class GameManagerTut : MonoBehaviour
             }
         }
     }
+    
 
     public void ReturnHome()
     {

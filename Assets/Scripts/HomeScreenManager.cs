@@ -4,10 +4,9 @@ using UnityEngine.SceneManagement;
 
 public class HomeScreenManager : MonoBehaviour
 {
-    [SerializeField] private Canvas startScreen;
     
     [SerializeField] private Object tutorialScene;
-    [SerializeField] private Object track1Scene;
+    [SerializeField] private Object levelScene;
 
 
     private void Awake()
@@ -15,10 +14,10 @@ public class HomeScreenManager : MonoBehaviour
         Time.timeScale = 1f; 
     }
 
-    void Start()
-    {
-        startScreen.enabled = true;
-    }
+    // void Start()
+    // {
+    //     startScreen.enabled = true;
+    // }
 
     public void ViewLeaderboard()
     {
@@ -30,7 +29,7 @@ public class HomeScreenManager : MonoBehaviour
         if (tutorialScene != null)
         {
             Debug.Log("Loading scene...");
-            startScreen.enabled = false;
+            // startScreen.enabled = false;
             SceneManager.LoadScene(tutorialScene.name);
         }
         else
@@ -41,10 +40,10 @@ public class HomeScreenManager : MonoBehaviour
 
     public void StartGame()
     {
-        if (track1Scene != null)
+        if (levelScene != null)
         {
-            startScreen.enabled = false;
-            SceneManager.LoadScene(track1Scene.name);
+            // startScreen.enabled = false;
+            SceneManager.LoadScene(levelScene.name);
         }
     }
     public void QuitGame()

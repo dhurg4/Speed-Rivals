@@ -155,7 +155,7 @@ public class PlayerTut : MonoBehaviour
         } else if (other.gameObject.CompareTag("Scorer")) {
             if (checkColliders() == true)
             {   
-                GameManager.Instance.IncreaseLap(playerId);
+                GameManagerTut.Instance.IncreaseLap(playerId);
                 initialiseColliders(); //resets them to 0 so the player must hit all the colliders again
             }
             
@@ -179,6 +179,7 @@ public class PlayerTut : MonoBehaviour
 
     private bool checkColliders()
     {
+
         for (int i = 0; i < collidersBool.Count; i++)
         {
             if (!collidersBool[i])

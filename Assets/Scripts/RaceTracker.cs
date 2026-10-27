@@ -15,9 +15,7 @@ public class RaceTracker : MonoBehaviour
         else Destroy(gameObject);
     }
 
-    /// <summary>
     /// Calculates normalized race progress from 0.0 (Start) to 1.0 (Finish Line on Last Lap).
-    /// </summary>
     public float GetCarRaceProgress(Transform carTransform, int currentLap, int currentCheckpointIndex)
     {
         if (checkpoints == null || checkpoints.Count == 0) return 0f;

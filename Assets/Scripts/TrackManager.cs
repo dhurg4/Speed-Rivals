@@ -10,11 +10,11 @@ public class TrackManager : MonoBehaviour
     private void Start()
     {
         // Find all player cars active in the scene
-        Player[] players = Object.FindObjectsByType<Player>(FindObjectsSortMode.None);
+        PlayerTut[] players = Object.FindObjectsByType<PlayerTut>(FindObjectsSortMode.None);
 
         if (players.Length > 0)
         {
-            foreach (Player player in players)
+            foreach (PlayerTut player in players)
             {
                 player.SetTrackColliders(mapColliders, lapCollider);
             }
