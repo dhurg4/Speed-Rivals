@@ -8,6 +8,8 @@ public class HomeScreenManager : MonoBehaviour
     [SerializeField] private Object tutorialScene;
     [SerializeField] private Object levelScene;
 
+    [SerializeField] private Object leaderboardScene;
+
 
     private void Awake()
     {
@@ -22,6 +24,7 @@ public class HomeScreenManager : MonoBehaviour
     public void ViewLeaderboard()
     {
         Debug.Log("Showing Leaderboard...");
+        SceneManager.LoadScene(leaderboardScene.name);
     }
 
     public void StartTutorial()
