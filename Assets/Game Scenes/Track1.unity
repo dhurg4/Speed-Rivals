@@ -3894,6 +3894,10 @@ PrefabInstance:
       propertyPath: m_IsTrigger
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5647150465571880028, guid: 43b81038dd71c4558801ed94baef8d57, type: 3}
+      propertyPath: m_TerrainData
+      value: 
+      objectReference: {fileID: 15600000, guid: f127a6bc43b98463ab35e7dee86efbf5, type: 2}
     - target: {fileID: 6116732488243668534, guid: 43b81038dd71c4558801ed94baef8d57, type: 3}
       propertyPath: m_TagString
       value: TrackCollider
