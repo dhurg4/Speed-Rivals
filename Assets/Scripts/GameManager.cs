@@ -185,6 +185,7 @@ public class GameManager : MonoBehaviour
             {
                 lap1++;
                 lapText1.SetText("Lap: " + lap1);
+                Debug.Log("Lap: " + lap1);
                 player1.SetLap(lap1);
             }
             else
