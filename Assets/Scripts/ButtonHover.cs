@@ -1,6 +1,8 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 
+// adapted from: https://dev.to/adrielwerlich/creating-a-simple-hover-effect-using-c-script-p76
+
 public class ButtonHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
 {
     //increasing image x and y by 1.1
