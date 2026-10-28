@@ -30,6 +30,8 @@ public class GameManager : MonoBehaviour
     public int lap1 { get; private set; } = 0;
     public int lap2 { get; private set; } = 0;
 
+    public float RaceTime { get; private set; } = 0f;
+
     private void Awake()
     {
         if (Instance != null) {
@@ -78,6 +80,9 @@ public class GameManager : MonoBehaviour
 
         // Do not process world triggers if menu is open, in countdown, tutorial, or finished
         if (isMenuOpen || currentState != GameState.Gameplay) return;
+
+        // Tracks race time between Gameplay and Finished (automatically pauses when timeScale is 0)
+        RaceTime += Time.deltaTime;
     }
 
     public void ShowMenu()
@@ -170,11 +175,16 @@ public class GameManager : MonoBehaviour
         if (player2 != null) player2.enabled = true;
     }
 
-    public void RaceFinish()
+    public void RaceFinish(int winningPlayer)
     {
         currentState = GameState.Finished;
         raceFinish.enabled = true;
         Pause();
+
+        if (LeaderboardEntryUI.Instance != null)
+        {
+            LeaderboardEntryUI.Instance.CheckRaceResult(winningPlayer, RaceTime);
+        }
     }
 
     public void IncreaseLap(int player)
@@ -185,13 +195,12 @@ public class GameManager : MonoBehaviour
             {
                 lap1++;
                 lapText1.SetText("Lap: " + lap1);
-                Debug.Log("Lap: " + lap1);
                 player1.SetLap(lap1);
             }
             else
             {
-                winnerDisplay.SetText("Player 1 Wins!");
-                RaceFinish();
+                winnerDisplay.SetText($"Player 1 Wins!\nTime: {LeaderboardData.FormatTime(RaceTime)}");
+                RaceFinish(1);
             }
         }
         else if (player == 2)
@@ -204,8 +213,8 @@ public class GameManager : MonoBehaviour
             }
             else
             {
-                winnerDisplay.SetText("Player 2 Wins!");
-                RaceFinish();
+                winnerDisplay.SetText($"Player 2 Wins!\nTime: {LeaderboardData.FormatTime(RaceTime)}");
+                RaceFinish(2);
             }
         }
     }

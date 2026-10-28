@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 
-public class Leaderboard : MonoBehaviour
+public class LeaderboardSceneManager : MonoBehaviour
 {
 
     [SerializeField] private Object homeScene;
