@@ -325,7 +325,7 @@ Transform:
   m_GameObject: {fileID: 203844586}
   serializedVersion: 2
   m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
-  m_LocalPosition: {x: 0, y: 3, z: 0}
+  m_LocalPosition: {x: 106.5, y: 39.7, z: 112}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -343,6 +343,7 @@ GameObject:
   - component: {fileID: 257570855}
   - component: {fileID: 257570854}
   - component: {fileID: 257570853}
+  - component: {fileID: 257570856}
   m_Layer: 5
   m_Name: Home
   m_TagString: Untagged
@@ -463,6 +464,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 257570851}
   m_CullTransparentMesh: 1
+--- !u!114 &257570856
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 257570851}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e9ab025bb7b7401aa43e7c8518caab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  hoverScale: {x: 1.1, y: 1.1, z: 1}
+  speed: 12
 --- !u!65 &301568959 stripped
 BoxCollider:
   m_CorrespondingSourceObject: {fileID: 4073052689736618935, guid: 43b81038dd71c4558801ed94baef8d57, type: 3}
@@ -1809,6 +1824,7 @@ GameObject:
   - component: {fileID: 873582016}
   - component: {fileID: 873582015}
   - component: {fileID: 873582014}
+  - component: {fileID: 873582017}
   m_Layer: 5
   m_Name: Return
   m_TagString: Untagged
@@ -1929,6 +1945,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 873582012}
   m_CullTransparentMesh: 1
+--- !u!114 &873582017
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 873582012}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e9ab025bb7b7401aa43e7c8518caab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  hoverScale: {x: 1.1, y: 1.1, z: 1}
+  speed: 12
 --- !u!1 &907770032
 GameObject:
   m_ObjectHideFlags: 0
@@ -2053,6 +2083,7 @@ GameObject:
   - component: {fileID: 986029454}
   - component: {fileID: 986029453}
   - component: {fileID: 986029452}
+  - component: {fileID: 986029455}
   m_Layer: 0
   m_Name: HomeScreen
   m_TagString: Untagged
@@ -2173,6 +2204,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 986029450}
   m_CullTransparentMesh: 1
+--- !u!114 &986029455
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 986029450}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e9ab025bb7b7401aa43e7c8518caab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  hoverScale: {x: 1.1, y: 1.1, z: 1}
+  speed: 12
 --- !u!1001 &987269178
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2591,6 +2636,7 @@ GameObject:
   - component: {fileID: 1182160954}
   - component: {fileID: 1182160953}
   - component: {fileID: 1182160952}
+  - component: {fileID: 1182160955}
   m_Layer: 0
   m_Name: PlayAgain
   m_TagString: Untagged
@@ -2711,6 +2757,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1182160950}
   m_CullTransparentMesh: 1
+--- !u!114 &1182160955
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1182160950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e9ab025bb7b7401aa43e7c8518caab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  hoverScale: {x: 1.1, y: 1.1, z: 1}
+  speed: 12
 --- !u!65 &1217698080 stripped
 BoxCollider:
   m_CorrespondingSourceObject: {fileID: 8039286708918439340, guid: 43b81038dd71c4558801ed94baef8d57, type: 3}

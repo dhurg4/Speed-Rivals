@@ -258,6 +258,7 @@ GameObject:
   - component: {fileID: 333015397}
   - component: {fileID: 333015396}
   - component: {fileID: 333015395}
+  - component: {fileID: 333015398}
   m_Layer: 0
   m_Name: Leaderboard
   m_TagString: Untagged
@@ -378,6 +379,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 333015393}
   m_CullTransparentMesh: 1
+--- !u!114 &333015398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 333015393}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e9ab025bb7b7401aa43e7c8518caab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  hoverScale: {x: 1.1, y: 1.1, z: 1}
+  speed: 12
 --- !u!1 &586696508
 GameObject:
   m_ObjectHideFlags: 0
@@ -511,6 +526,7 @@ GameObject:
   - component: {fileID: 769210466}
   - component: {fileID: 769210465}
   - component: {fileID: 769210464}
+  - component: {fileID: 769210467}
   m_Layer: 0
   m_Name: Start
   m_TagString: Untagged
@@ -564,7 +580,7 @@ MonoBehaviour:
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
-    m_FadeDuration: 0.1
+    m_FadeDuration: 0.2
   m_SpriteState:
     m_HighlightedSprite: {fileID: 0}
     m_PressedSprite: {fileID: 0}
@@ -631,6 +647,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 769210462}
   m_CullTransparentMesh: 1
+--- !u!114 &769210467
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 769210462}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e9ab025bb7b7401aa43e7c8518caab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  hoverScale: {x: 1.1, y: 1.1, z: 1}
+  speed: 12
 --- !u!1 &951195683
 GameObject:
   m_ObjectHideFlags: 0
@@ -977,6 +1007,7 @@ GameObject:
   - component: {fileID: 1939479894}
   - component: {fileID: 1939479893}
   - component: {fileID: 1939479892}
+  - component: {fileID: 1939479895}
   m_Layer: 0
   m_Name: Exit
   m_TagString: Untagged
@@ -1097,6 +1128,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1939479890}
   m_CullTransparentMesh: 1
+--- !u!114 &1939479895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1939479890}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e9ab025bb7b7401aa43e7c8518caab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  hoverScale: {x: 1.1, y: 1.1, z: 1}
+  speed: 12
 --- !u!1 &2019835361
 GameObject:
   m_ObjectHideFlags: 0
@@ -1188,6 +1233,7 @@ GameObject:
   - component: {fileID: 2068512687}
   - component: {fileID: 2068512686}
   - component: {fileID: 2068512685}
+  - component: {fileID: 2068512688}
   m_Layer: 0
   m_Name: Tutorial
   m_TagString: Untagged
@@ -1308,6 +1354,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2068512683}
   m_CullTransparentMesh: 1
+--- !u!114 &2068512688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2068512683}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e9ab025bb7b7401aa43e7c8518caab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  hoverScale: {x: 1.1, y: 1.1, z: 1}
+  speed: 12
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

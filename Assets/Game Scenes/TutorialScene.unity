@@ -5869,6 +5869,7 @@ GameObject:
   - component: {fileID: 864161454}
   - component: {fileID: 864161453}
   - component: {fileID: 864161452}
+  - component: {fileID: 864161455}
   m_Layer: 0
   m_Name: PlayAgain
   m_TagString: Untagged
@@ -5989,6 +5990,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 864161450}
   m_CullTransparentMesh: 1
+--- !u!114 &864161455
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 864161450}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e9ab025bb7b7401aa43e7c8518caab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  hoverScale: {x: 1.1, y: 1.1, z: 1}
+  speed: 12
 --- !u!146 &867406647 stripped
 WheelCollider:
   m_CorrespondingSourceObject: {fileID: 7161689254267407433, guid: e9be6b9d71ce20345b55b654f6eca5d9, type: 3}
@@ -6011,6 +6026,7 @@ GameObject:
   - component: {fileID: 869247033}
   - component: {fileID: 869247032}
   - component: {fileID: 869247031}
+  - component: {fileID: 869247034}
   m_Layer: 5
   m_Name: Home
   m_TagString: Untagged
@@ -6131,6 +6147,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 869247029}
   m_CullTransparentMesh: 1
+--- !u!114 &869247034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 869247029}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e9ab025bb7b7401aa43e7c8518caab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  hoverScale: {x: 1.1, y: 1.1, z: 1}
+  speed: 12
 --- !u!1001 &883517801
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7736,6 +7766,7 @@ GameObject:
   - component: {fileID: 1286851691}
   - component: {fileID: 1286851690}
   - component: {fileID: 1286851689}
+  - component: {fileID: 1286851692}
   m_Layer: 5
   m_Name: Return
   m_TagString: Untagged
@@ -7856,6 +7887,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1286851687}
   m_CullTransparentMesh: 1
+--- !u!114 &1286851692
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1286851687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e9ab025bb7b7401aa43e7c8518caab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  hoverScale: {x: 1.1, y: 1.1, z: 1}
+  speed: 12
 --- !u!1 &1291740883 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3879817418852141368, guid: e9be6b9d71ce20345b55b654f6eca5d9, type: 3}
@@ -13117,6 +13162,7 @@ GameObject:
   - component: {fileID: 2139648225}
   - component: {fileID: 2139648224}
   - component: {fileID: 2139648223}
+  - component: {fileID: 2139648226}
   m_Layer: 0
   m_Name: HomeScreen
   m_TagString: Untagged
@@ -13237,6 +13283,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2139648221}
   m_CullTransparentMesh: 1
+--- !u!114 &2139648226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2139648221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e9ab025bb7b7401aa43e7c8518caab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  hoverScale: {x: 1.1, y: 1.1, z: 1}
+  speed: 12
 --- !u!65 &1450303151237956406 stripped
 BoxCollider:
   m_CorrespondingSourceObject: {fileID: 4385662900750398142, guid: dbf949dc7b0934207bf3866b3fe4cdb7, type: 3}
