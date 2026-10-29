@@ -26,5 +26,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Game Scenes/TutorialScene.unity
     guid: c2b9c2482141d4b03886d79b29d28cbd
+  - enabled: 1
+    path: Assets/Game Scenes/Track2.unity
+    guid: f6d589ffa7cdf448a87b36230f78ae73
+  - enabled: 1
+    path: Assets/Game Scenes/Track3.unity
+    guid: c0928c7734d254eaa859cfbdc6713d83
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
