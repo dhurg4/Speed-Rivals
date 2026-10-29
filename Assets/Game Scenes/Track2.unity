@@ -6762,15 +6762,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6acf320b58d5044b2924688fab9f26d0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  player1: {fileID: 2022157979}
-  player2: {fileID: 885681842}
-  lapText1: {fileID: 1260727053}
-  lapText2: {fileID: 2136751532}
+  trackNumber: 2
   raceFinish: {fileID: 67842793}
   winnerDisplay: {fileID: 551706892}
   countdownDisplay: {fileID: 1996209935}
   menu: {fileID: 1293129708}
   homeScene: {fileID: 102900000, guid: 469b4698028fe4c85baae6686224d238, type: 3}
+  player1: {fileID: 2022157979}
+  player2: {fileID: 885681842}
+  lapText1: {fileID: 1260727053}
+  lapText2: {fileID: 2136751532}
 --- !u!4 &1727841114
 Transform:
   m_ObjectHideFlags: 0

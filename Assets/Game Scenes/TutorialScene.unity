@@ -5426,10 +5426,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RaceTracker
   checkpoints:
+  - {fileID: 6144999615813462741}
   - {fileID: 4760231950273950025}
   - {fileID: 4525625997760244628}
   - {fileID: 3359047833310976516}
-  - {fileID: 6144999615813462741}
   totalLaps: 3
 --- !u!114 &778898149
 MonoBehaviour:

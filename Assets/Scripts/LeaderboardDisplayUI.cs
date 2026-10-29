@@ -4,7 +4,7 @@ using TMPro;
 
 public class LeaderboardDisplayUI : MonoBehaviour
 {
-    [Header("Leaderboard Rows (Size: 3)")]
+    [Header("Leaderboard Rows")]
     [SerializeField] private TextMeshProUGUI[] entryRankTexts; // Elements 0, 1, 2
     [SerializeField] private TextMeshProUGUI[] entryNameTexts; // Elements 0, 1, 2
     [SerializeField] private TextMeshProUGUI[] entryTimeTexts; // Elements 0, 1, 2

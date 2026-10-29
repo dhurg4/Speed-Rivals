@@ -50,6 +50,7 @@ public class RaceTracker : MonoBehaviour
         float totalCheckpointsPassed = (completedLaps * totalCheckpoints) + fromIndex + segmentProgress;
 
         float totalTrackCheckpoints = totalLaps * totalCheckpoints;
+        Debug.Log($"fromIndex: {fromIndex} ({checkpoints[fromIndex].name}), toIndex: {toIndex} ({checkpoints[toIndex].name}), segmentProgress: {segmentProgress}, carPos: {carTransform.position}");
         return Mathf.Clamp01(totalCheckpointsPassed / totalTrackCheckpoints);
     }
 

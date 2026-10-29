@@ -2,6 +2,7 @@ using UnityEngine;
 using TMPro;
 using System.Collections;
 using UnityEngine.SceneManagement;
+using System.Diagnostics.Tracing;
 
 [DefaultExecutionOrder(-1)]
 public class GameManager : MonoBehaviour
@@ -11,19 +12,24 @@ public class GameManager : MonoBehaviour
     public enum GameState { Countdown, Tutorial, Gameplay, Finished }
     public GameState currentState { get; private set; } = GameState.Countdown;
 
+    [Header("Track Information")]
+
+    [SerializeField] private int trackNumber;
+
+    [SerializeField] private Canvas raceFinish;
+    [SerializeField] private TextMeshProUGUI winnerDisplay;
+    [SerializeField] private TextMeshProUGUI countdownDisplay;
+    [SerializeField] private Canvas menu;
+    [SerializeField] private Object homeScene;
+
+    [Header("Player Information")]
+
     [SerializeField] private Player player1;
     [SerializeField] private Player player2;
 
     [SerializeField] private TextMeshProUGUI lapText1;
     [SerializeField] private TextMeshProUGUI lapText2;
 
-    [SerializeField] private Canvas raceFinish;
-    [SerializeField] private TextMeshProUGUI winnerDisplay;
-    [SerializeField] private TextMeshProUGUI countdownDisplay;
-    [SerializeField] private Canvas menu;
-
-
-    [SerializeField] private Object homeScene;
 
     private bool isMenuOpen = false;
 
@@ -185,6 +191,9 @@ public class GameManager : MonoBehaviour
         {
             LeaderboardEntryUI.Instance.CheckRaceResult(winningPlayer, RaceTime);
         }
+
+        LevelData.SetTrackComplete(trackNumber);
+
     }
 
     public void IncreaseLap(int player)
