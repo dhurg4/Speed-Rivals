@@ -10,6 +10,8 @@ public class HomeScreenManager : MonoBehaviour
 
     [SerializeField] private Object leaderboardScene;
 
+    [SerializeField] private Object customizationScene;
+
 
     private void Awake()
     {
@@ -57,4 +59,19 @@ public class HomeScreenManager : MonoBehaviour
         Debug.Log("Game is exiting");
 
     }
+
+    public void OpenCustomization()
+    {
+    if (customizationScene != null)
+    {
+        SceneManager.LoadScene(customizationScene.name);
+    }
+    else
+    {
+        Debug.LogError(
+            "Customization Scene is not assigned in the Inspector!"
+        );
+    }
+    }
+    
 }
