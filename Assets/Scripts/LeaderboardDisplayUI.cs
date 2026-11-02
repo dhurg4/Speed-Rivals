@@ -5,7 +5,6 @@ using TMPro;
 public class LeaderboardDisplayUI : MonoBehaviour
 {
     [Header("Leaderboard Rows")]
-    [SerializeField] private TextMeshProUGUI[] entryRankTexts; // Elements 0, 1, 2
     [SerializeField] private TextMeshProUGUI[] entryNameTexts; // Elements 0, 1, 2
     [SerializeField] private TextMeshProUGUI[] entryTimeTexts; // Elements 0, 1, 2
 
@@ -22,8 +21,6 @@ public class LeaderboardDisplayUI : MonoBehaviour
         {
             if (i < entries.Count)
             {
-                if (entryRankTexts != null && i < entryRankTexts.Length && entryRankTexts[i] != null)
-                    entryRankTexts[i].SetText($"#{i + 1}");
 
                 if (entryNameTexts != null && i < entryNameTexts.Length && entryNameTexts[i] != null)
                     entryNameTexts[i].SetText(entries[i].playerName);
@@ -33,8 +30,7 @@ public class LeaderboardDisplayUI : MonoBehaviour
             }
             else
             {
-                if (entryRankTexts != null && i < entryRankTexts.Length && entryRankTexts[i] != null)
-                    entryRankTexts[i].SetText($"#{i + 1}");
+
 
                 if (entryNameTexts != null && i < entryNameTexts.Length && entryNameTexts[i] != null)
                     entryNameTexts[i].SetText("---");
