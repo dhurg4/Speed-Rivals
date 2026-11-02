@@ -724,10 +724,10 @@ MonoBehaviour:
   track1Button: {fileID: 1570482505}
   track2Button: {fileID: 849063888}
   track3Button: {fileID: 98186563}
-  track1: {fileID: 102900000, guid: 71d637ef984d34cc088072c688f00e1e, type: 3}
+  track1: {fileID: 102900000, guid: 3d21d48f88cb8497a9527bd798f1c9d3, type: 3}
   track2: {fileID: 102900000, guid: f6d589ffa7cdf448a87b36230f78ae73, type: 3}
   track3: {fileID: 102900000, guid: c4398c2ee2b21477599552d21ddac2fc, type: 3}
-  homeScreen: {fileID: 102900000, guid: 469b4698028fe4c85baae6686224d238, type: 3}
+  homeScreen: {fileID: 102900000, guid: 649403b276a3840a29bdfaa61e28617b, type: 3}
 --- !u!1 &849063886
 GameObject:
   m_ObjectHideFlags: 0

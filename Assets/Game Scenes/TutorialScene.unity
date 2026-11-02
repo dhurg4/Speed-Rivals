@@ -8740,7 +8740,7 @@ MonoBehaviour:
   lapTutCollider: {fileID: 4172565917544231559}
   turnTriggerDistance: 15
   lapTriggerDistance: 5
-  homeScene: {fileID: 102900000, guid: 469b4698028fe4c85baae6686224d238, type: 3}
+  homeScene: {fileID: 102900000, guid: 649403b276a3840a29bdfaa61e28617b, type: 3}
 --- !u!81 &1385697565
 AudioListener:
   m_ObjectHideFlags: 0
