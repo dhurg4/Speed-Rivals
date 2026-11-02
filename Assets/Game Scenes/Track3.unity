@@ -4555,6 +4555,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.600001, y: 1.4, z: 3.0000007}
   m_Center: {x: 0.000015258789, y: 0.7, z: -0.0000038146973}
+<<<<<<< HEAD
 --- !u!1 &973071976
 GameObject:
   m_ObjectHideFlags: 0
@@ -4607,6 +4608,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RectMask2D
   m_Padding: {x: -8, y: -5, z: -8, w: -5}
   m_Softness: {x: 0, y: 0}
+=======
+>>>>>>> 4fbaad227b5b265159c8da3113f3207e4a764838
 --- !u!4 &983027898 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6940370352453172950, guid: 3083062fbc005407780f1bf1a98c1f45, type: 3}
