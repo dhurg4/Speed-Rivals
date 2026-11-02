@@ -11,8 +11,7 @@ public class GameManagerTut : MonoBehaviour
     public enum GameState { Countdown, Tutorial, Gameplay, Finished }
     public GameState currentState { get; private set; } = GameState.Countdown;
 
-    [SerializeField] private PlayerTut player1;
-    [SerializeField] private PlayerTut player2;
+    [Header("Track Information")]
 
     [SerializeField] private TextMeshProUGUI lapText1;
     [SerializeField] private TextMeshProUGUI lapText2;
@@ -22,12 +21,25 @@ public class GameManagerTut : MonoBehaviour
     [SerializeField] private TextMeshProUGUI countdownDisplay;
     [SerializeField] private Canvas menu;
 
+    [SerializeField] private Object homeScene;
+
+    [Header("Audio Settings")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip countdownTickSound;
+    [SerializeField] private AudioClip countdownGoSound;
+
+    [Header("Player Information")]
+    [SerializeField] private PlayerTut player1;
+    [SerializeField] private PlayerTut player2;
+
+    
+    [Header("Tutorial Colliders")]
     [SerializeField] private BoxCollider turnTutCollider;
     [SerializeField] private BoxCollider lapTutCollider;
     [SerializeField] private float turnTriggerDistance = 15f; 
     [SerializeField] private float lapTriggerDistance = 5f;
 
-    [SerializeField] private Object homeScene;
+  
 
     private bool turnTutTriggered = false;
     private bool lapTutTriggered = false;
@@ -140,8 +152,15 @@ public class GameManagerTut : MonoBehaviour
 
         int count = seconds;
        
-        while (count > 0) {
+        while (count > 0) 
+        {
             countdownDisplay.SetText(count.ToString());
+
+            // Play the tick/beep sound for 3, 2, 1
+            if (countdownTickSound != null && audioSource != null)
+            {
+                audioSource.PlayOneShot(countdownTickSound);
+            }
 
             // Pause countdown timer if escape menu is open
             float timer = 0f;
@@ -159,6 +178,12 @@ public class GameManagerTut : MonoBehaviour
        
         countdownDisplay.SetText("GO!");
 
+        // Play the final "GO!" sound
+        if (countdownGoSound != null && audioSource != null)
+        {
+            audioSource.PlayOneShot(countdownGoSound);
+        }
+
         // Pause display hold if escape menu is open
         float goTimer = 0f;
         while (goTimer < 1f)
@@ -172,10 +197,6 @@ public class GameManagerTut : MonoBehaviour
 
         countdownDisplay.enabled = false;
 
-        // Run initial tutorial routine before starting gameplay
-        yield return StartCoroutine(TutorialRoutine());
-
-        // Start active gameplay only after countdown & initial tutorials finish
         currentState = GameState.Gameplay;
         if (!isMenuOpen)
         {

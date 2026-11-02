@@ -22,6 +22,11 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Canvas menu;
     [SerializeField] private Object homeScene;
 
+    [Header("Audio Settings")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip countdownTickSound;
+    [SerializeField] private AudioClip countdownGoSound;  
+
     [Header("Player Information")]
 
     [SerializeField] private Player player1;
@@ -117,7 +122,6 @@ public class GameManager : MonoBehaviour
             if (player2 != null) player2.enabled = false;
         }
     }
-
     private IEnumerator CountdownRoutine(int seconds)
     {
         currentState = GameState.Countdown;
@@ -125,8 +129,15 @@ public class GameManager : MonoBehaviour
 
         int count = seconds;
        
-        while (count > 0) {
+        while (count > 0) 
+        {
             countdownDisplay.SetText(count.ToString());
+
+            // Play the tick/beep sound for 3, 2, 1
+            if (countdownTickSound != null && audioSource != null)
+            {
+                audioSource.PlayOneShot(countdownTickSound);
+            }
 
             // Pause countdown timer if escape menu is open
             float timer = 0f;
@@ -143,6 +154,12 @@ public class GameManager : MonoBehaviour
         }
        
         countdownDisplay.SetText("GO!");
+
+        // Play the final "GO!" sound
+        if (countdownGoSound != null && audioSource != null)
+        {
+            audioSource.PlayOneShot(countdownGoSound);
+        }
 
         // Pause display hold if escape menu is open
         float goTimer = 0f;
