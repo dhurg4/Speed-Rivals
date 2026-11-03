@@ -7971,7 +7971,7 @@ TerrainCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_TerrainData: {fileID: 15600000, guid: eaa762ad1895848c7af3e44bd743dfed, type: 2}
+  m_TerrainData: {fileID: 15600000, guid: 78a4a7965c6a74db29491459a5e5785b, type: 2}
   m_EnableTreeColliders: 1
 --- !u!218 &2078233675
 Terrain:
@@ -7982,7 +7982,7 @@ Terrain:
   m_GameObject: {fileID: 2078233672}
   m_Enabled: 1
   serializedVersion: 6
-  m_TerrainData: {fileID: 15600000, guid: eaa762ad1895848c7af3e44bd743dfed, type: 2}
+  m_TerrainData: {fileID: 15600000, guid: 78a4a7965c6a74db29491459a5e5785b, type: 2}
   m_TreeDistance: 5000
   m_TreeBillboardDistance: 50
   m_TreeCrossFadeLength: 5
