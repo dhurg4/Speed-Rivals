@@ -1578,7 +1578,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6acf320b58d5044b2924688fab9f26d0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  trackNumber: 1
+  trackNumber: 0
   raceFinish: {fileID: 1130946196}
   winnerDisplay: {fileID: 448886520}
   countdownDisplay: {fileID: 872533918}
@@ -3285,7 +3285,7 @@ Terrain:
   m_GameObject: {fileID: 1497435215}
   m_Enabled: 1
   serializedVersion: 6
-  m_TerrainData: {fileID: 0}
+  m_TerrainData: {fileID: 15600000, guid: 7757b7c3b19d844d58990b39c2dec51c, type: 2}
   m_TreeDistance: 5000
   m_TreeBillboardDistance: 50
   m_TreeCrossFadeLength: 5

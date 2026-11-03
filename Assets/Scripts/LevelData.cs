@@ -1,46 +1,55 @@
-using System;
+using System.Collections.Generic;
 using UnityEngine;
+
 public static class LevelData
 {
-    private static bool track1Complete = false;
-    private static bool track2Complete = false;
-    private static bool track3Complete = false;    
-    
+    // Holds completion status where index corresponds to (trackNumber - 1)
+    private static List<bool> trackCompletionList = new List<bool>();
+
+    // Sets completion for a track using 1-based numbering (Track 1 = index 0).
     public static void SetTrackComplete(int trackNumber)
     {
-        if(trackNumber == 1)
+        if (trackNumber < 0)
         {
-            track1Complete = true;
-        }
-        
-        if(trackNumber == 2)
-        {
-            track2Complete = true;
+            Debug.LogWarning($"Invalid track number: {trackNumber}. Track numbers should start from 0.");
+            return;
         }
 
-        if(trackNumber == 3)
-        {
-            track3Complete = true;
-        }
-
+        int index = trackNumber;
+        EnsureCapacity(index);
+        trackCompletionList[index] = true;
     }
 
+    // Gets completion status for a track (1-based). Returns false if not yet completed or registered.
     public static bool GetTrackComplete(int trackNumber)
     {
-        if(trackNumber == 1)
+        if (trackNumber < 0)
         {
-            return track1Complete;
-        }
-        
-        else if(trackNumber == 2)
-        {
-            return track2Complete;
+            Debug.LogWarning($"Invalid track number: {trackNumber}. Track numbers should start from 0.");
+            return false;
         }
 
-        else
+        int index = trackNumber;
+        if (index < trackCompletionList.Count)
         {
-            return track3Complete;
+            return trackCompletionList[index];
         }
-        
+
+        return false;
+    }
+
+    // Resets all track completion progress.
+    public static void ResetProgress()
+    {
+        trackCompletionList.Clear();
+    }
+
+    // Automatically expands the list with 'false' values if an index beyond current bounds is accessed.
+    private static void EnsureCapacity(int targetIndex)
+    {
+        while (trackCompletionList.Count <= targetIndex)
+        {
+            trackCompletionList.Add(false);
+        }
     }
 }

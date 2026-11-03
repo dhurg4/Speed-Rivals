@@ -204,12 +204,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 370424906}
         m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
-        m_MethodName: Track3
-        m_Mode: 1
+        m_MethodName: LoadTrack
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 2
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -721,12 +721,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 298709855a5b3466cbd3ab75ad0f7093, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
-  track1Button: {fileID: 1570482505}
-  track2Button: {fileID: 849063888}
-  track3Button: {fileID: 98186563}
-  track1: {fileID: 102900000, guid: 3d21d48f88cb8497a9527bd798f1c9d3, type: 3}
-  track2: {fileID: 102900000, guid: f6d589ffa7cdf448a87b36230f78ae73, type: 3}
-  track3: {fileID: 102900000, guid: c4398c2ee2b21477599552d21ddac2fc, type: 3}
+  trackButtons:
+  - {fileID: 1570482505}
+  - {fileID: 849063888}
+  - {fileID: 98186563}
+  tracks:
+  - {fileID: 102900000, guid: 3d21d48f88cb8497a9527bd798f1c9d3, type: 3}
+  - {fileID: 102900000, guid: f6d589ffa7cdf448a87b36230f78ae73, type: 3}
+  - {fileID: 102900000, guid: f01d7a48f7ee5454e8dc65deb3bc4c1e, type: 3}
   homeScreen: {fileID: 102900000, guid: 649403b276a3840a29bdfaa61e28617b, type: 3}
 --- !u!1 &849063886
 GameObject:
@@ -813,12 +815,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 370424906}
         m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
-        m_MethodName: Track2
-        m_Mode: 1
+        m_MethodName: LoadTrack
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 1
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -1280,8 +1282,8 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 370424906}
         m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
-        m_MethodName: Track1
-        m_Mode: 1
+        m_MethodName: LoadTrack
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine

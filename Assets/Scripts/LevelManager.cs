@@ -1,83 +1,81 @@
-using System.Runtime.Serialization;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using TMPro;
 using UnityEngine.UI;
 
 public class LevelManager : MonoBehaviour
 {
-
-    [Header("Buttons")]
-    [SerializeField] Button track1Button;
-    [SerializeField] Button track2Button;
-    [SerializeField] Button track3Button;
+    [Header("UI Elements")]
+    [Tooltip("Buttons matching track order: index 0 = Track 1, index 1 = Track 2, etc.")]
+    [SerializeField] private List<Button> trackButtons = new List<Button>();
 
     [Header("Scenes")]
-    [SerializeField] Object track1;
-    [SerializeField] Object track2;
-    [SerializeField] Object track3;
-    [SerializeField] Object homeScreen;
+    [SerializeField] private List<Object> tracks = new List<Object>();
+    [SerializeField] private Object homeScreen;
 
-    private bool track1Complete = LevelData.GetTrackComplete(1);
-    private bool track2Complete = LevelData.GetTrackComplete(2);
-    private bool track3Complete = LevelData.GetTrackComplete(3);
+    private List<bool> trackCompletionStatus = new List<bool>();
 
-
-    void Awake()
+    private void Awake()
     {
-        if (track1Complete == false)
+        InitializeTrackStatuses();
+        UpdateAllButtonStates();
+    }
+
+    // Loads completion status dynamically for however many tracks are assigned.
+    private void InitializeTrackStatuses()
+    {
+        trackCompletionStatus.Clear();
+        for (int i = 0; i < tracks.Count; i++)
         {
-            track2Button.interactable = false;
-        }else
-        {
-            track2Button.interactable = true;   
-        }
-        if(track2Complete == false)
-        {
-            track3Button.interactable = false;
-        }else
-        {
-            track3Button.interactable = true;
+            trackCompletionStatus.Add(LevelData.GetTrackComplete(i));
         }
     }
 
-    public void Track1()
+    // Updates button interactability based on whether all prior tracks are finished.
+    private void UpdateAllButtonStates()
     {
-        if (track1 != null)
+        for (int i = 0; i < trackButtons.Count; i++)
         {
-            SceneManager.LoadScene(track1.name);
+            if (trackButtons[i] != null)
+            {
+                trackButtons[i].interactable = ArePreviousTracksCompleted(i);
+            }
         }
     }
 
-    public void Track2()
+    // Checks whether all levels strictly before the given zero-based index were completed.
+    private bool ArePreviousTracksCompleted(int targetTrackIndex)
     {
-        if (track2 != null)
+        // First track has no prerequisites
+        if (targetTrackIndex == 0) return true;
+
+        for (int i = 0; i < targetTrackIndex; i++)
         {
-            if(track1Complete == true)
+            if (!trackCompletionStatus[i])
             {
-                SceneManager.LoadScene(track2.name);
+                return false;
             }
-            else
-            {
-                Debug.Log("Must complete Track 1 First");
-            }
-            
         }
+
+        return true;
     }
 
-    public void Track3()
+    // Single method for all track buttons
+    public void LoadTrack(int trackIndex)
     {
-        if (track3 != null)
+        if (trackIndex < 0 || trackIndex >= tracks.Count || tracks[trackIndex] == null)
         {
-            if(track1Complete == true && track2Complete == true)
-            {
-                SceneManager.LoadScene(track3.name);
-            }
-            else
-            {
-                Debug.Log("Complete simpler tracks first.");
-            }
-            
+            Debug.LogWarning($"Track at index {trackIndex} is invalid or not assigned.");
+            return;
+        }
+
+        if (ArePreviousTracksCompleted(trackIndex))
+        {
+            SceneManager.LoadScene(tracks[trackIndex].name);
+        }
+        else
+        {
+            Debug.Log($"Track {trackIndex + 1} locked: complete all previous tracks first.");
         }
     }
 
@@ -87,6 +85,5 @@ public class LevelManager : MonoBehaviour
         {
             SceneManager.LoadScene(homeScreen.name);
         }
-
     }
 }

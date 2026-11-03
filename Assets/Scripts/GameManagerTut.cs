@@ -201,6 +201,8 @@ public class GameManagerTut : MonoBehaviour
         if (!isMenuOpen)
         {
             Play();
+            StartCoroutine(TutorialRoutine());
+
         }
     }
 
@@ -276,6 +278,8 @@ public class GameManagerTut : MonoBehaviour
 
         player1.hideBrakeTut();
         player2.hideBrakeTut();
+
+        currentState = GameState.Gameplay;
 
         if (!isMenuOpen) Play();
 
