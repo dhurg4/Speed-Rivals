@@ -15,6 +15,7 @@ public class HomeScreenManager : MonoBehaviour
 
     private void Awake()
     {
+        AudioListener.pause = false;
         Time.timeScale = 1f; 
     }
 

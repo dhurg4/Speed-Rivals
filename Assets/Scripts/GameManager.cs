@@ -26,6 +26,9 @@ public class GameManager : MonoBehaviour
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private AudioClip countdownTickSound;
     [SerializeField] private AudioClip countdownGoSound;  
+    [SerializeField] private AudioSource bgmAudioSource;
+    [SerializeField] private AudioSource raceEndAudioSource;
+
 
     [Header("Player Information")]
 
@@ -52,8 +55,17 @@ public class GameManager : MonoBehaviour
             Instance = this;
         }
 
+        AudioListener.pause = false;
+        raceEndAudioSource.enabled = false;
         raceFinish.enabled = false;
         menu.enabled = false;
+
+        // Exempt background music from global AudioListener pausing
+        if (bgmAudioSource != null && raceEndAudioSource != null)
+        {
+            bgmAudioSource.ignoreListenerPause = true;
+            raceEndAudioSource.ignoreListenerPause = true;
+        }
 
         lap1 = 1;
         lap2 = 1;
@@ -99,6 +111,7 @@ public class GameManager : MonoBehaviour
     public void ShowMenu()
     {
         isMenuOpen = true;
+        AudioListener.pause = true;
         menu.enabled = true;
         Pause(); // Freezes game time and disables player components
     }
@@ -107,7 +120,8 @@ public class GameManager : MonoBehaviour
     {
         menu.enabled = false;
         isMenuOpen = false;
-        
+        AudioListener.pause = false;
+
         // ONLY re-enable player movement if we were in actual gameplay prior to pausing!
         if (currentState == GameState.Gameplay)
         {
@@ -202,6 +216,12 @@ public class GameManager : MonoBehaviour
     {
         currentState = GameState.Finished;
         raceFinish.enabled = true;
+        raceEndAudioSource.enabled = true;
+        bgmAudioSource.enabled = false;
+        AudioListener.pause = true;
+
+
+
         Pause();
 
         if (LeaderboardEntryUI.Instance != null)

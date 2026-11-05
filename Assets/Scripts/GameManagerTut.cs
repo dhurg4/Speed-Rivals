@@ -27,6 +27,8 @@ public class GameManagerTut : MonoBehaviour
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private AudioClip countdownTickSound;
     [SerializeField] private AudioClip countdownGoSound;
+    [SerializeField] private AudioSource bgmAudioSource;
+    [SerializeField] private AudioSource raceEndAudioSource;
 
     [Header("Player Information")]
     [SerializeField] private PlayerTut player1;
@@ -58,8 +60,17 @@ public class GameManagerTut : MonoBehaviour
             Instance = this;
         }
 
+        AudioListener.pause = false;
         raceFinish.enabled = false;
         menu.enabled = false;
+        raceEndAudioSource.enabled = false;
+
+        // Exempt background music from global AudioListener pausing
+        if (bgmAudioSource != null && raceEndAudioSource != null)
+        {
+            bgmAudioSource.ignoreListenerPause = true;
+            raceEndAudioSource.ignoreListenerPause = true;
+        }
 
         lap1 = 1;
         lap2 = 1;
@@ -122,6 +133,7 @@ public class GameManagerTut : MonoBehaviour
     {
         isMenuOpen = true;
         menu.enabled = true;
+        AudioListener.pause = true;
         Pause(); // Freezes game time and disables player components
     }
 
@@ -129,6 +141,7 @@ public class GameManagerTut : MonoBehaviour
     {
         menu.enabled = false;
         isMenuOpen = false;
+        AudioListener.pause = false;
         
         // ONLY re-enable player movement if we were in actual gameplay prior to pausing!
         if (currentState == GameState.Gameplay)
@@ -214,11 +227,13 @@ public class GameManagerTut : MonoBehaviour
 
         player1.showLapTut();
         player2.showLapTut();
+        AudioListener.pause = true;
 
         yield return WaitUntilSpacePressed();
 
         player1.hideLapTut();
         player2.hideLapTut();
+        AudioListener.pause = false;
 
         currentState = previousState;
         if (!isMenuOpen && currentState == GameState.Gameplay) 
@@ -235,11 +250,13 @@ public class GameManagerTut : MonoBehaviour
 
         player1.showTurningTut();
         player2.showTurningTut();
+        AudioListener.pause = true;
 
         yield return WaitUntilSpacePressed();
 
         player1.hideTurningTut();
         player2.hideTurningTut();
+        AudioListener.pause = false;
 
         currentState = previousState;
         if (!isMenuOpen && currentState == GameState.Gameplay) 
@@ -256,6 +273,7 @@ public class GameManagerTut : MonoBehaviour
         yield return WaitRealtime(0.5f);
 
         Pause();
+        AudioListener.pause = true;
         player1.showForwardTut();
         player2.showForwardTut();
 
@@ -263,6 +281,7 @@ public class GameManagerTut : MonoBehaviour
 
         player1.hideForwardTut();
         player2.hideForwardTut();
+        AudioListener.pause = false;
 
         if (!isMenuOpen) Play();
 
@@ -273,11 +292,13 @@ public class GameManagerTut : MonoBehaviour
         Pause();
         player1.showBrakeTut();
         player2.showBrakeTut();
+        AudioListener.pause = true;
 
         yield return WaitUntilSpacePressed();
 
         player1.hideBrakeTut();
         player2.hideBrakeTut();
+        AudioListener.pause = false;
 
         currentState = GameState.Gameplay;
 
@@ -344,6 +365,10 @@ public class GameManagerTut : MonoBehaviour
     {
         currentState = GameState.Finished;
         raceFinish.enabled = true;
+        raceEndAudioSource.enabled = true;
+        bgmAudioSource.enabled = false;
+        AudioListener.pause = true;
+
         Pause();
     }
 

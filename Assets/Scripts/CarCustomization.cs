@@ -12,6 +12,7 @@ public class CarCustomization : MonoBehaviour
 
     private void Start()
     {
+        AudioListener.pause = false;
         player1Index = LoadSelection("Player1Car", player1Cars);
         player2Index = LoadSelection("Player2Car", player2Cars);
 
