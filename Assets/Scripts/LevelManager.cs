@@ -46,8 +46,8 @@ public class LevelManager : MonoBehaviour
     // Checks whether all levels strictly before the given zero-based index were completed.
     private bool ArePreviousTracksCompleted(int targetTrackIndex)
     {
-        trackCompletionStatus[0] = true; //TESTING
-        trackCompletionStatus[1] = true; //TESTING
+        // trackCompletionStatus[0] = true; //TESTING
+        // trackCompletionStatus[1] = true; //TESTING
 
         // First track has no prerequisites
         if (targetTrackIndex == 0) return true;
