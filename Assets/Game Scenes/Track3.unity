@@ -817,14 +817,14 @@ RectTransform:
   m_GameObject: {fileID: 250492888}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.5943537, y: 0.5943537, z: 0.5943537}
+  m_LocalScale: {x: 0.7, y: 0.5943537, z: 0.5943537}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 545120629}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000061035156, y: 118.87076}
+  m_AnchoredPosition: {x: -0.000061035156, y: 140}
   m_SizeDelta: {x: 1000, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &250492890
@@ -849,8 +849,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: WINNER
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: a668c1b5275b5474e9ded95f55937952, type: 2}
-  m_sharedMaterial: {fileID: -7451512678744099375, guid: a668c1b5275b5474e9ded95f55937952, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 3e0329dcc60bb448186d98e3ea34d83c, type: 2}
+  m_sharedMaterial: {fileID: -7694680288435112336, guid: 3e0329dcc60bb448186d98e3ea34d83c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -884,7 +884,7 @@ MonoBehaviour:
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
-  m_characterSpacing: 0
+  m_characterSpacing: 2
   m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
@@ -10729,15 +10729,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.392}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: -7584623773455218922, guid: b6afbaee976f14940849c8f389e88a54, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -13279,8 +13279,8 @@ SceneRoots:
   - {fileID: 525582067}
   - {fileID: 599725633}
   - {fileID: 564338029}
-  - {fileID: 545120629}
   - {fileID: 1190732447}
+  - {fileID: 545120629}
   - {fileID: 1495952621}
   - {fileID: 468123523}
   - {fileID: 1724381462}
