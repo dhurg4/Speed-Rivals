@@ -21,6 +21,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI countdownDisplay;
     [SerializeField] private Canvas menu;
     [SerializeField] private Object homeScene;
+    [SerializeField] private Canvas startMessage;
 
     [Header("Audio Settings")]
     [SerializeField] private AudioSource audioSource;
@@ -59,6 +60,7 @@ public class GameManager : MonoBehaviour
         raceEndAudioSource.enabled = false;
         raceFinish.enabled = false;
         menu.enabled = false;
+        countdownDisplay.enabled = false;
 
         // Exempt background music from global AudioListener pausing
         if (bgmAudioSource != null && raceEndAudioSource != null)
@@ -83,7 +85,39 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
+        Pause();
+
+        StartCoroutine(showMessage());
+    }
+
+    private IEnumerator showMessage()
+    {
+        AudioListener.pause = true;
+        
+        if (startMessage != null)
+        {
+            startMessage.enabled = true;
+        }
+        
+        //wait until continue to start countdown
+        yield return WaitUntilSpacePressed();
+
+        startMessage.enabled = false;
+        AudioListener.pause = false;
         StartCoroutine(CountdownRoutine(3));
+
+    }
+
+    private IEnumerator WaitUntilSpacePressed()
+    {
+        while (true)
+        {
+            if (!isMenuOpen && Input.GetKeyDown(KeyCode.Space))
+            {
+                break;
+            }
+            yield return null;
+        }
     }
 
     public void Update()
@@ -139,6 +173,7 @@ public class GameManager : MonoBehaviour
     private IEnumerator CountdownRoutine(int seconds)
     {
         currentState = GameState.Countdown;
+        countdownDisplay.enabled = true;
         Pause();
 
         int count = seconds;
