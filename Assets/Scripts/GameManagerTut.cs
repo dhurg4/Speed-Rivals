@@ -41,6 +41,11 @@ public class GameManagerTut : MonoBehaviour
     [SerializeField] private float turnTriggerDistance = 15f; 
     [SerializeField] private float lapTriggerDistance = 5f;
 
+    [Header("Opening HUD Popup")]
+    [SerializeField] private GameObject startMessage;
+
+    [SerializeField] private GameObject corneringHint;
+
   
 
     private bool turnTutTriggered = false;
@@ -59,6 +64,10 @@ public class GameManagerTut : MonoBehaviour
         } else {
             Instance = this;
         }
+
+        // Hide the cornering hint until the turn tutorial starts.
+        if (corneringHint != null)
+            corneringHint.SetActive(false);
 
         AudioListener.pause = false;
         raceFinish.enabled = false;
@@ -86,10 +95,30 @@ public class GameManagerTut : MonoBehaviour
         }
     }
 
-    private void Start()
+    private IEnumerator Start()
+{
+    currentState = GameState.Tutorial;
+    Pause();
+
+    countdownDisplay.SetText("");
+    countdownDisplay.enabled = false;
+
+    if (startMessage != null)
     {
-        StartCoroutine(CountdownRoutine(3));
+        startMessage.SetActive(true);
+        startMessage.transform.SetAsLastSibling();
+
+        // Display the popup before accepting input.
+        yield return null;
+
+        yield return WaitUntilSpacePressed();
+
+        startMessage.SetActive(false);
     }
+
+    countdownDisplay.enabled = true;
+    yield return CountdownRoutine(3);
+}
 
     public void Update()
     {
@@ -250,12 +279,16 @@ public class GameManagerTut : MonoBehaviour
 
         player1.showTurningTut();
         player2.showTurningTut();
+        if (corneringHint != null)
+            corneringHint.SetActive(true);
         AudioListener.pause = true;
 
         yield return WaitUntilSpacePressed();
 
         player1.hideTurningTut();
         player2.hideTurningTut();
+        if (corneringHint != null)
+            corneringHint.SetActive(false);
         AudioListener.pause = false;
 
         currentState = previousState;
