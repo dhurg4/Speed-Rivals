@@ -452,8 +452,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Select a Level
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
-  m_sharedMaterial: {fileID: -6031801211741550723, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
+  m_sharedMaterial: {fileID: 4273072700486284108, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

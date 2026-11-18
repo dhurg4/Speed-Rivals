@@ -2032,8 +2032,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
-  m_sharedMaterial: {fileID: -6031801211741550723, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
+  m_sharedMaterial: {fileID: 4273072700486284108, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4532,8 +4532,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: WINNER
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: a668c1b5275b5474e9ded95f55937952, type: 2}
-  m_sharedMaterial: {fileID: -7451512678744099375, guid: a668c1b5275b5474e9ded95f55937952, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 3e0329dcc60bb448186d98e3ea34d83c, type: 2}
+  m_sharedMaterial: {fileID: -7694680288435112336, guid: 3e0329dcc60bb448186d98e3ea34d83c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4985,8 +4985,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Lap: x'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
-  m_sharedMaterial: {fileID: -6031801211741550723, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
+  m_sharedMaterial: {fileID: 4273072700486284108, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -8003,8 +8003,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
-  m_sharedMaterial: {fileID: -6031801211741550723, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
+  m_sharedMaterial: {fileID: 4273072700486284108, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -9625,8 +9625,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
-  m_sharedMaterial: {fileID: -6031801211741550723, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
+  m_sharedMaterial: {fileID: 4273072700486284108, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -10683,8 +10683,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Lap: x'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
-  m_sharedMaterial: {fileID: -6031801211741550723, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
+  m_sharedMaterial: {fileID: 4273072700486284108, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -11557,8 +11557,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: x
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
-  m_sharedMaterial: {fileID: -6031801211741550723, guid: 61f2142f0689b45e79f5e2614d774f56, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
+  m_sharedMaterial: {fileID: 4273072700486284108, guid: d60e6da651df84a28a98b09974b7f25f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -12610,15 +12610,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.392}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: -7584623773455218922, guid: b6afbaee976f14940849c8f389e88a54, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
