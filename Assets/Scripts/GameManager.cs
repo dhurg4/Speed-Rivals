@@ -20,7 +20,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI winnerDisplay;
     [SerializeField] private TextMeshProUGUI countdownDisplay;
     [SerializeField] private Canvas menu;
-    [SerializeField] private Object homeScene;
+    [SerializeField] private string homeSceneName;
     [SerializeField] private Canvas startMessage;
 
     [Header("Audio Settings")]
@@ -303,7 +303,7 @@ public class GameManager : MonoBehaviour
     public void ReturnHome()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene(homeScene.name);
+        SceneManager.LoadScene(homeSceneName);
     }
 
     public void ResetGame()

@@ -5,14 +5,14 @@ using UnityEngine.SceneManagement;
 public class LeaderboardSceneManager : MonoBehaviour
 {
 
-    [SerializeField] private Object homeScene;
+    [SerializeField] private string homeSceneName;
 
 
     public void ReturnHome()
     {
-        if (homeScene != null)
+        if (homeSceneName != null)
         {
-            SceneManager.LoadScene(homeScene.name);
+            SceneManager.LoadScene(homeSceneName);
         }
         else
         {

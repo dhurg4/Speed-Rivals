@@ -2117,7 +2117,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5b7c5453c2b34cb1a62355b76ec4182, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Leaderboard
-  homeScene: {fileID: 102900000, guid: 649403b276a3840a29bdfaa61e28617b, type: 3}
+  homeSceneName: Home Scene
 --- !u!82 &1650821595
 AudioSource:
   m_ObjectHideFlags: 0

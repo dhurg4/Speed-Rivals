@@ -5,12 +5,12 @@ using UnityEngine.SceneManagement;
 public class HomeScreenManager : MonoBehaviour
 {
     
-    [SerializeField] private Object tutorialScene;
-    [SerializeField] private Object levelScene;
+    [SerializeField] private string tutorialSceneName;
+    [SerializeField] private string levelSceneName;
 
-    [SerializeField] private Object leaderboardScene;
+    [SerializeField] private string leaderboardSceneName;
 
-    [SerializeField] private Object customizationScene;
+    [SerializeField] private string customizationSceneName;
 
 
     private void Awake()
@@ -27,16 +27,16 @@ public class HomeScreenManager : MonoBehaviour
     public void ViewLeaderboard()
     {
         Debug.Log("Showing Leaderboard...");
-        SceneManager.LoadScene(leaderboardScene.name);
+        SceneManager.LoadScene(leaderboardSceneName);
     }
 
     public void StartTutorial()
     {
-        if (tutorialScene != null)
+        if (tutorialSceneName != null)
         {
             Debug.Log("Loading scene...");
             // startScreen.enabled = false;
-            SceneManager.LoadScene(tutorialScene.name);
+            SceneManager.LoadScene(tutorialSceneName);
         }
         else
         {
@@ -46,10 +46,10 @@ public class HomeScreenManager : MonoBehaviour
 
     public void StartGame()
     {
-        if (levelScene != null)
+        if (levelSceneName != null)
         {
             // startScreen.enabled = false;
-            SceneManager.LoadScene(levelScene.name);
+            SceneManager.LoadScene(levelSceneName);
         }
     }
     public void QuitGame()
@@ -63,9 +63,9 @@ public class HomeScreenManager : MonoBehaviour
 
     public void OpenCustomization()
     {
-    if (customizationScene != null)
+    if (customizationSceneName != null)
     {
-        SceneManager.LoadScene(customizationScene.name);
+        SceneManager.LoadScene(customizationSceneName);
     }
     else
     {

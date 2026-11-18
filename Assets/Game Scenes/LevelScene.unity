@@ -727,10 +727,10 @@ MonoBehaviour:
   - {fileID: 849063888}
   - {fileID: 98186563}
   tracks:
-  - {fileID: 102900000, guid: 3d21d48f88cb8497a9527bd798f1c9d3, type: 3}
-  - {fileID: 102900000, guid: f6d589ffa7cdf448a87b36230f78ae73, type: 3}
-  - {fileID: 102900000, guid: f01d7a48f7ee5454e8dc65deb3bc4c1e, type: 3}
-  homeScreen: {fileID: 102900000, guid: 649403b276a3840a29bdfaa61e28617b, type: 3}
+  - Track1
+  - Track2
+  - Track3
+  homeScreenName: Home Scene
 --- !u!82 &370424907
 AudioSource:
   m_ObjectHideFlags: 0

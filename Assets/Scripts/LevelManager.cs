@@ -10,8 +10,8 @@ public class LevelManager : MonoBehaviour
     [SerializeField] private List<Button> trackButtons = new List<Button>();
 
     [Header("Scenes")]
-    [SerializeField] private List<Object> tracks = new List<Object>();
-    [SerializeField] private Object homeScreen;
+    [SerializeField] private List<string> tracks = new List<string>();
+    [SerializeField] private string homeScreenName;
 
     private List<bool> trackCompletionStatus = new List<bool>();
 
@@ -74,7 +74,7 @@ public class LevelManager : MonoBehaviour
 
         if (ArePreviousTracksCompleted(trackIndex))
         {
-            SceneManager.LoadScene(tracks[trackIndex].name);
+            SceneManager.LoadScene(tracks[trackIndex]);
         }
         else
         {
@@ -84,9 +84,9 @@ public class LevelManager : MonoBehaviour
 
     public void Cancel()
     {
-        if (homeScreen != null)
+        if (homeScreenName != null)
         {
-            SceneManager.LoadScene(homeScreen.name);
+            SceneManager.LoadScene(homeScreenName);
         }
     }
 }

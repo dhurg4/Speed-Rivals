@@ -1711,10 +1711,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddc57a4f6eec248b889ff9f1b4f8f0a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HomeScreenManager
-  tutorialScene: {fileID: 102900000, guid: c2b9c2482141d4b03886d79b29d28cbd, type: 3}
-  levelScene: {fileID: 102900000, guid: 2813f7dcfec2a4d93b679650cf4d527d, type: 3}
-  leaderboardScene: {fileID: 102900000, guid: a49ed4fbaa1254edda759ff2442f2b8d, type: 3}
-  customizationScene: {fileID: 102900000, guid: 224b1e32210684868918b7d6daa3238d, type: 3}
+  tutorialSceneName: TutorialScene
+  levelSceneName: LevelScene
+  leaderboardSceneName: Leaderboard Scene
+  customizationSceneName: CustomizationScene
 --- !u!82 &1326606018
 AudioSource:
   m_ObjectHideFlags: 0

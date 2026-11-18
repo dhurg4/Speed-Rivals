@@ -20,8 +20,32 @@ MonoBehaviour:
     rid: 36695180322275329
   m_ActivePlatformGuid: 
   m_AdditionalPlatformBuildSettings: []
-  m_OverrideGlobalSceneList: 0
-  m_Scenes: []
+  m_OverrideGlobalSceneList: 1
+  m_Scenes:
+  - m_enabled: 1
+    m_path: Assets/Game Scenes/Home Scene.unity
+    m_guid: 649403b276a3840a29bdfaa61e28617b
+  - m_enabled: 1
+    m_path: Assets/Game Scenes/CustomizationScene.unity
+    m_guid: 224b1e32210684868918b7d6daa3238d
+  - m_enabled: 1
+    m_path: Assets/Game Scenes/Leaderboard Scene.unity
+    m_guid: a49ed4fbaa1254edda759ff2442f2b8d
+  - m_enabled: 1
+    m_path: Assets/Game Scenes/LevelScene.unity
+    m_guid: 2813f7dcfec2a4d93b679650cf4d527d
+  - m_enabled: 1
+    m_path: Assets/Game Scenes/Track2.unity
+    m_guid: f6d589ffa7cdf448a87b36230f78ae73
+  - m_enabled: 1
+    m_path: Assets/Game Scenes/Track1.unity
+    m_guid: 3d21d48f88cb8497a9527bd798f1c9d3
+  - m_enabled: 1
+    m_path: Assets/Game Scenes/Track3.unity
+    m_guid: f01d7a48f7ee5454e8dc65deb3bc4c1e
+  - m_enabled: 1
+    m_path: Assets/Game Scenes/TutorialScene.unity
+    m_guid: c2b9c2482141d4b03886d79b29d28cbd
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:
