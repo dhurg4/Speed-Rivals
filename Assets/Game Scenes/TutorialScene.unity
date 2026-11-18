@@ -892,7 +892,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 393.5, y: 169.23119}
+  m_AnchoredPosition: {x: 393.5, y: 170}
   m_SizeDelta: {x: 231, y: 67}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &69463724
@@ -2548,20 +2548,20 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 237325358}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1361460567}
   - {fileID: 2107931809}
-  m_Father: {fileID: 2022548002}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 400, y: 225.03226}
-  m_SizeDelta: {x: 800, y: 450.0645}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 0}
 --- !u!114 &237325360
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4781,7 +4781,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -11.499992, y: 170.05504}
+  m_AnchoredPosition: {x: -11.5, y: 170}
   m_SizeDelta: {x: 230.99998, y: 67.8898}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &659803273
@@ -5809,9 +5809,9 @@ RectTransform:
   - {fileID: 662333146}
   m_Father: {fileID: 305289255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 100, y: -45}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -305, y: 180}
   m_SizeDelta: {x: 160, y: 40}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &792302424
@@ -7722,8 +7722,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\u2192"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: e606d2552ffc641559cf14a0bd2a8418, type: 2}
+  m_sharedMaterial: {fileID: 308683909773849863, guid: e606d2552ffc641559cf14a0bd2a8418, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -8292,8 +8292,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\u2190"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: e606d2552ffc641559cf14a0bd2a8418, type: 2}
+  m_sharedMaterial: {fileID: 308683909773849863, guid: e606d2552ffc641559cf14a0bd2a8418, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -13377,7 +13377,6 @@ RectTransform:
   - {fileID: 2119993176}
   - {fileID: 1556078869}
   - {fileID: 659803274}
-  - {fileID: 237325359}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -14508,3 +14507,4 @@ SceneRoots:
   - {fileID: 8268205167273874985}
   - {fileID: 32915870}
   - {fileID: 1817236228}
+  - {fileID: 237325359}
